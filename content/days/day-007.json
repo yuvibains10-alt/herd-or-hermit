@@ -1,0 +1,2989 @@
+{
+  "day": 7,
+  "prompts": [
+    {
+      "slot": 1,
+      "target": "crowd",
+      "hint": "Summer treats",
+      "text": "Name an ice cream flavour",
+      "answers": [
+        {
+          "name": "Vanilla",
+          "aliases": [
+            "vanilla bean",
+            "french vanilla"
+          ],
+          "seed": 300
+        },
+        {
+          "name": "Chocolate",
+          "aliases": [
+            "double chocolate",
+            "dark chocolate",
+            "milk chocolate"
+          ],
+          "seed": 280
+        },
+        {
+          "name": "Strawberry",
+          "aliases": [],
+          "seed": 150
+        },
+        {
+          "name": "Mint Choc Chip",
+          "aliases": [
+            "mint chocolate chip",
+            "mint chip",
+            "mint choc"
+          ],
+          "seed": 60
+        },
+        {
+          "name": "Cookies and Cream",
+          "aliases": [
+            "cookies n cream",
+            "oreo"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Salted Caramel",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Cookie Dough",
+          "aliases": [
+            "chocolate chip cookie dough"
+          ],
+          "seed": 20
+        },
+        {
+          "name": "Rum and Raisin",
+          "aliases": [
+            "rum raisin"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Neapolitan",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Pistachio",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Rocky Road",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Caramel",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Coffee",
+          "aliases": [
+            "espresso"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Toffee",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Mint",
+          "aliases": [
+            "peppermint"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Raspberry Ripple",
+          "aliases": [
+            "ripple"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Chocolate Chip",
+          "aliases": [
+            "choc chip"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Bubblegum",
+          "aliases": [
+            "bubble gum"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Butter Pecan",
+          "aliases": [
+            "pecan"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Banana",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Lemon",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Mango",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Honeycomb",
+          "aliases": [
+            "hokey pokey"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Peanut Butter",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Butterscotch",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Coconut",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Cherry",
+          "aliases": [
+            "black cherry"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Raspberry",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Hazelnut",
+          "aliases": [
+            "gianduja"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Birthday Cake",
+          "aliases": [
+            "cake batter"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Cotton Candy",
+          "aliases": [
+            "candy floss",
+            "candyfloss"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Pralines and Cream",
+          "aliases": [
+            "praline"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Matcha",
+          "aliases": [
+            "green tea"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Brownie",
+          "aliases": [
+            "chocolate fudge brownie"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Stracciatella",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Maple Walnut",
+          "aliases": [
+            "walnut"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Blueberry",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Peach",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Honey",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Cheesecake",
+          "aliases": [
+            "strawberry cheesecake"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Tiramisu",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Dulce de Leche",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Tutti Frutti",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Clotted Cream",
+          "aliases": [
+            "cornish"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "White Chocolate",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Fudge",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Mocha",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Almond",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Passion Fruit",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lime",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Orange",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Black Sesame",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ube",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lavender",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rose",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cinnamon",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ginger",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Gingerbread",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pumpkin",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Apple Pie",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fior di Latte",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pineapple",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Watermelon",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lychee",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Red Bean",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Taro",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Liquorice",
+          "aliases": [
+            "licorice"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Moose Tracks",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Superman",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Blue Moon",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Spumoni",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Malt",
+          "aliases": [
+            "malted milk"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Marshmallow",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chocolate Orange",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Banoffee",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lemon Meringue",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Custard",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Earl Grey",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Irish Cream",
+          "aliases": [
+            "baileys"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Cardamom",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kulfi",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Saffron",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sea Salt",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Olive Oil",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Key Lime Pie",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rhubarb and Custard",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Eton Mess",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chunky Monkey",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Phish Food",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cherry Garcia",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Avocado",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Durian",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Black Forest",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Smores",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Grape",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kiwi",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bacon",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Basil",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chilli Chocolate",
+          "aliases": [
+            "chili chocolate"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "After Eight",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Biscoff",
+          "aliases": [
+            "lotus biscoff"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Jaffa Cake",
+          "aliases": [],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "target": "niche",
+      "hint": "Once upon a time",
+      "text": "Name a mythical creature",
+      "answers": [
+        {
+          "name": "Dragon",
+          "aliases": [],
+          "seed": 250
+        },
+        {
+          "name": "Unicorn",
+          "aliases": [],
+          "seed": 250
+        },
+        {
+          "name": "Mermaid",
+          "aliases": [
+            "merman"
+          ],
+          "seed": 80
+        },
+        {
+          "name": "Fairy",
+          "aliases": [
+            "faerie"
+          ],
+          "seed": 40
+        },
+        {
+          "name": "Phoenix",
+          "aliases": [],
+          "seed": 40
+        },
+        {
+          "name": "Vampire",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Werewolf",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Griffin",
+          "aliases": [
+            "gryphon",
+            "griffon"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Pegasus",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Centaur",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Minotaur",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Troll",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Elf",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Yeti",
+          "aliases": [
+            "abominable snowman"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Bigfoot",
+          "aliases": [
+            "sasquatch"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Loch Ness Monster",
+          "aliases": [
+            "nessie"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Goblin",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Ogre",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Leprechaun",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Cyclops",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Gnome",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Kraken",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Medusa",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Zombie",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Hydra",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Sphinx",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Giant",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Dwarf",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Siren",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Djinn",
+          "aliases": [
+            "genie",
+            "jinn"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Ghost",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Banshee",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Basilisk",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Pixie",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Chimera",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Harpy",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Faun",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Nymph",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Chupacabra",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Golem",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Cerberus",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Orc",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Gorgon",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Mummy",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Satyr",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Sprite",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Imp",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Kelpie",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Selkie",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Wendigo",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Hippogriff",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Manticore",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Wyvern",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Leviathan",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Gargoyle",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Sea Serpent",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Bogeyman",
+          "aliases": [
+            "boogeyman",
+            "bogey man",
+            "boogie man"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Cockatrice",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dryad",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hobgoblin",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Brownie",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Thunderbird",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kitsune",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kappa",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tengu",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Oni",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Qilin",
+          "aliases": [
+            "kirin"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Behemoth",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fenrir",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sleipnir",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Jormungandr",
+          "aliases": [
+            "midgard serpent"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Valkyrie",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Roc",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bunyip",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mothman",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Jersey Devil",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Jackalope",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Wraith",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ghoul",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hobbit",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ent",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Boggart",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kobold",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pooka",
+          "aliases": [
+            "puca",
+            "púca"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Will-o'-the-wisp",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Succubus",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lamia",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Scylla",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Nemean Lion",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rusalka",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Firebird",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hellhound",
+          "aliases": [
+            "black shuck"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Krampus",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Garuda",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Naga",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rakshasa",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Jabberwock",
+          "aliases": [
+            "jabberwocky"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Naiad",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Incubus",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Charybdis",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Typhon",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Echidna",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Baba Yaga",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Domovoi",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Nuckelavee",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Yowie",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tanuki",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bakeneko",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Wolpertinger",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lich",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Salamander",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tooth Fairy",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ifrit",
+          "aliases": [
+            "efreet"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Ghast",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Nue",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kumiho",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Simurgh",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lamassu",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ammit",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Anzu",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Questing Beast",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bugbear",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Redcap",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Changeling",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Doppelganger",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Shapeshifter",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mapinguari",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tikbalang",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Aswang",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ahool",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mokele-mbembe",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sea Monster",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Wyrm",
+          "aliases": [],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "target": "crowd",
+      "hint": "Back to school",
+      "text": "Name a shape",
+      "answers": [
+        {
+          "name": "Circle",
+          "aliases": [],
+          "seed": 280
+        },
+        {
+          "name": "Square",
+          "aliases": [],
+          "seed": 250
+        },
+        {
+          "name": "Triangle",
+          "aliases": [],
+          "seed": 250
+        },
+        {
+          "name": "Rectangle",
+          "aliases": [],
+          "seed": 80
+        },
+        {
+          "name": "Star",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Oval",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Pentagon",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Hexagon",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Octagon",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Heart",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Diamond",
+          "aliases": [
+            "lozenge"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Sphere",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Cube",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Rhombus",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Parallelogram",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Pyramid",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Cylinder",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Cone",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Trapezium",
+          "aliases": [
+            "trapezoid"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Cuboid",
+          "aliases": [
+            "rectangular prism"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Prism",
+          "aliases": [
+            "triangular prism"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Heptagon",
+          "aliases": [
+            "septagon"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Decagon",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Kite",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Crescent",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Semicircle",
+          "aliases": [
+            "semi-circle",
+            "half circle"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Ellipse",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Nonagon",
+          "aliases": [
+            "enneagon"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Polygon",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Quadrilateral",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Cross",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Oblong",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Dodecagon",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hendecagon",
+          "aliases": [
+            "undecagon"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Arrow",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Spiral",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Torus",
+          "aliases": [
+            "doughnut",
+            "donut",
+            "ring"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Hemisphere",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tetrahedron",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Octahedron",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dodecahedron",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Icosahedron",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ellipsoid",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pentagram",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hexagram",
+          "aliases": [
+            "star of david"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Parallelepiped",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sector",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Annulus",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Teardrop",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chevron",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rhomboid",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Frustum",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Arc",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Square-based Pyramid",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Quadrant",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lune",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Trefoil",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Squircle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Deltoid",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pentagonal Prism",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hexagonal Prism",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Polyhedron",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Octagram",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Reuleaux Triangle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cardioid",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Egg",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lens",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Parabola",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Helix",
+          "aliases": [],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "target": "niche",
+      "hint": "Jewellery box",
+      "text": "Name a gemstone or precious stone",
+      "answers": [
+        {
+          "name": "Diamond",
+          "aliases": [],
+          "seed": 300
+        },
+        {
+          "name": "Ruby",
+          "aliases": [],
+          "seed": 200
+        },
+        {
+          "name": "Emerald",
+          "aliases": [],
+          "seed": 150
+        },
+        {
+          "name": "Sapphire",
+          "aliases": [],
+          "seed": 120
+        },
+        {
+          "name": "Pearl",
+          "aliases": [],
+          "seed": 40
+        },
+        {
+          "name": "Amethyst",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Opal",
+          "aliases": [
+            "black opal",
+            "fire opal"
+          ],
+          "seed": 20
+        },
+        {
+          "name": "Topaz",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Jade",
+          "aliases": [
+            "jadeite",
+            "nephrite"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Garnet",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Turquoise",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Aquamarine",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Amber",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Quartz",
+          "aliases": [
+            "rose quartz",
+            "clear quartz",
+            "rock crystal",
+            "smoky quartz"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Onyx",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Lapis Lazuli",
+          "aliases": [
+            "lapis"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Citrine",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Peridot",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Moonstone",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Jasper",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Agate",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Tanzanite",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Tourmaline",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Malachite",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Obsidian",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Coral",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Jet",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Alexandrite",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Tiger's Eye",
+          "aliases": [
+            "tiger eye"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Zircon",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cubic Zirconia",
+          "aliases": [
+            "cz"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Spinel",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Morganite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Beryl",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bloodstone",
+          "aliases": [
+            "heliotrope"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Carnelian",
+          "aliases": [
+            "cornelian"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Labradorite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sunstone",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chalcedony",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chrysoprase",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rhodochrosite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rhodonite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kunzite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Iolite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Benitoite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Taaffeite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Painite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fluorite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Azurite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Larimar",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sodalite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hematite",
+          "aliases": [
+            "haematite"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Pyrite",
+          "aliases": [
+            "fool's gold"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Ammolite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Andalusite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Apatite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chrysoberyl",
+          "aliases": [
+            "cat's eye",
+            "cats eye"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Diopside",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kyanite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Prehnite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Aventurine",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Amazonite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Charoite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sugilite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Howlite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Selenite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Moldavite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ametrine",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mother of Pearl",
+          "aliases": [
+            "nacre"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Tsavorite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Demantoid",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Padparadscha",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Heliodor",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Goshenite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Red Beryl",
+          "aliases": [
+            "bixbite"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Grandidierite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Musgravite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Jeremejevite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Serendibite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Poudretteite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Paraiba",
+          "aliases": [
+            "paraiba tourmaline"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Star Sapphire",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ivory",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chrysocolla",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Unakite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dumortierite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Variscite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Seraphinite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Zoisite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Thulite",
+          "aliases": [],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "target": "choice",
+      "hint": "On the dance floor",
+      "text": "Name a style of dance",
+      "answers": [
+        {
+          "name": "Ballet",
+          "aliases": [],
+          "seed": 200
+        },
+        {
+          "name": "Salsa",
+          "aliases": [],
+          "seed": 120
+        },
+        {
+          "name": "Tango",
+          "aliases": [
+            "argentine tango"
+          ],
+          "seed": 100
+        },
+        {
+          "name": "Waltz",
+          "aliases": [
+            "viennese waltz"
+          ],
+          "seed": 100
+        },
+        {
+          "name": "Breakdance",
+          "aliases": [
+            "breakdancing",
+            "breaking",
+            "b-boying",
+            "break dance"
+          ],
+          "seed": 40
+        },
+        {
+          "name": "Hip Hop",
+          "aliases": [
+            "hiphop"
+          ],
+          "seed": 40
+        },
+        {
+          "name": "Tap",
+          "aliases": [
+            "tap dance",
+            "tap dancing"
+          ],
+          "seed": 40
+        },
+        {
+          "name": "Cha-cha",
+          "aliases": [
+            "cha-cha-cha",
+            "cha cha cha"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Foxtrot",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Samba",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Macarena",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Rumba",
+          "aliases": [
+            "rhumba"
+          ],
+          "seed": 20
+        },
+        {
+          "name": "Jive",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Line Dance",
+          "aliases": [
+            "line dancing"
+          ],
+          "seed": 20
+        },
+        {
+          "name": "Ballroom",
+          "aliases": [
+            "ballroom dancing"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Flamenco",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Disco",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Jazz",
+          "aliases": [
+            "jazz dance"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Twist",
+          "aliases": [
+            "the twist"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Charleston",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Swing",
+          "aliases": [
+            "swing dance"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Can-can",
+          "aliases": [
+            "cancan"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Conga",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Hokey Cokey",
+          "aliases": [
+            "hokey pokey"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Belly Dance",
+          "aliases": [
+            "belly dancing"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Contemporary",
+          "aliases": [
+            "contemporary dance"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Moonwalk",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Quickstep",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Paso Doble",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Limbo",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Irish Dance",
+          "aliases": [
+            "irish dancing",
+            "riverdance"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Polka",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Lindy Hop",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Morris Dance",
+          "aliases": [
+            "morris dancing"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Twerk",
+          "aliases": [
+            "twerking"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Hula",
+          "aliases": [
+            "hula dance"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Street Dance",
+          "aliases": [
+            "street"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Square Dance",
+          "aliases": [
+            "square dancing"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Mambo",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Bachata",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Zumba",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Modern",
+          "aliases": [
+            "modern dance"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Highland Fling",
+          "aliases": [
+            "highland dance",
+            "highland dancing"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Ceilidh",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Merengue",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Lambada",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Floss",
+          "aliases": [
+            "the floss"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Robot",
+          "aliases": [
+            "the robot"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Haka",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Bhangra",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Bollywood",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Worm",
+          "aliases": [
+            "the worm"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Voguing",
+          "aliases": [
+            "vogue"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Electric Slide",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Cha-cha Slide",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "YMCA",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Capoeira",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Jitterbug",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Pole Dance",
+          "aliases": [
+            "pole dancing"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Jig",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Barn Dance",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Two-step",
+          "aliases": [
+            "texas two step"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Slow Dance",
+          "aliases": [
+            "slow dancing"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Bolero",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kizomba",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Krump",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Popping",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Locking",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Running Man",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pogo",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Shuffle",
+          "aliases": [
+            "cutting shapes"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Gangnam Style",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bharatanatyam",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kathak",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bunny Hop",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mashed Potato",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Locomotion",
+          "aliases": [
+            "the loco-motion",
+            "loco-motion"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Hustle",
+          "aliases": [
+            "the hustle"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Burlesque",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Clog Dance",
+          "aliases": [
+            "clogging"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Step Dance",
+          "aliases": [
+            "stepping"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Maypole Dance",
+          "aliases": [
+            "maypole"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Sword Dance",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Strip the Willow",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Gay Gordons",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Reel",
+          "aliases": [
+            "scottish reel",
+            "virginia reel"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Hornpipe",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Gavotte",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Minuet",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mazurka",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Polonaise",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Quadrille",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sarabande",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fandango",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tarantella",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hora",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sirtaki",
+          "aliases": [
+            "zorba"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Hopak",
+          "aliases": [
+            "cossack dance"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Lion Dance",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dragon Dance",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rain Dance",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Contra Dance",
+          "aliases": [
+            "contra"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Cotton-Eye Joe",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lyrical",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Interpretive",
+          "aliases": [
+            "interpretive dance"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "House",
+          "aliases": [
+            "house dance"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Dancehall",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bossa Nova",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cumbia",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Reggaeton",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hand Jive",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Boogaloo",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Shimmy",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bump",
+          "aliases": [
+            "the bump"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Watusi",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tinikling",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kuchipudi",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Odissi",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sevillanas",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Jota",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pavane",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Galliard",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Allemande",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bourrée",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Black Bottom",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Shag",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Balboa",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Boogie Woogie",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kpop",
+          "aliases": [
+            "k-pop"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Tutting",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Waacking",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dabke",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sega",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Soca",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Calypso",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Forro",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lambeth Walk",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Madison",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Stroll",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mosh",
+          "aliases": [
+            "moshing"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Skank",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sean-nos",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Butoh",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kecak",
+          "aliases": [],
+          "seed": 1
+        }
+      ]
+    }
+  ]
+}
