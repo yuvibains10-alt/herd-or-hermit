@@ -1,7 +1,7 @@
 // Cloudflare Worker: serves the game API. Static files are served by Workers Assets.
 import content from './content.gen.json';
 import {
-  baseScore, blendShares, isBravePick, matchAnswer, scoreSlot, tierFor, wagerCap,
+  baseScore, blendShares, isBravePick, matchAnswer, scoreSlot, STARTING_BANK, tierFor, wagerCap,
   type CompiledDay, type CompiledPrompt, type Mode,
 } from '../shared/engine.ts';
 import type { AnswerRequest, AnswerResponse, DayState, SlotProgress, StartRequest } from '../shared/api.ts';
@@ -14,7 +14,6 @@ export interface Env {
 const DAYS = (content as unknown as { days: CompiledDay[] }).days;
 const DAY_MS = 86_400_000;
 const DEVICE_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
-const TOP_SHOWN = 6;
 
 // Blocked-word sets are built once per isolate, not per request.
 const blockedCache = new Map<CompiledPrompt, Set<string>>();
@@ -88,7 +87,7 @@ async function loadDayData(env: Env, n: number): Promise<DayData> {
 
 /** Scores one player's plays in order against the day's current counts. */
 function scorePlays(day: CompiledDay, data: DayData, plays: PlayRow[]): { progress: SlotProgress[]; total: number } {
-  let total = 0;
+  let total = STARTING_BANK;
   const progress: SlotProgress[] = [];
   for (const play of plays) {
     const prompt = day.prompts[play.slot - 1];
@@ -102,9 +101,6 @@ function scorePlays(day: CompiledDay, data: DayData, plays: PlayRow[]): { progre
       const s = scoreSlot({ target: prompt.target, base, brave, wager: play.wager, totalBefore: total });
       total = s.totalAfter;
       const share = shares.p.get(play.answer_id) ?? 0;
-      const ranked = prompt.answers.map((a) => ({ a, p: shares.p.get(a.id)! })).sort((x, y) => y.p - x.p);
-      const top = ranked.slice(0, TOP_SHOWN).map(({ a, p }) => ({ name: a.name, pct: pct(p), mine: a.id === play.answer_id }));
-      if (!top.some((t) => t.mine)) top.push({ name: nameOf(prompt, play.answer_id), pct: pct(share), mine: true });
       entry.answer = {
         name: nameOf(prompt, play.answer_id),
         base,
@@ -115,7 +111,6 @@ function scorePlays(day: CompiledDay, data: DayData, plays: PlayRow[]): { progre
         pct: pct(share),
         sameCount: counts.get(play.answer_id) ?? 0,
         tier: tierFor(share),
-        top,
       };
     }
     progress.push(entry);
@@ -136,6 +131,7 @@ async function dayState(env: Env, n: number, device: string): Promise<DayState> 
       .all<PlayRow>(),
   ]);
   const { progress, total } = scorePlays(day, data, mine.results);
+  const mine_ = new Map(mine.results.map((r) => [r.slot, r.answer_id]));
   const finished = progress.length === 5 && progress.every((p) => p.answer);
 
   // Everyone who finished today, for the percentile and player count.
@@ -166,6 +162,19 @@ async function dayState(env: Env, n: number, device: string): Promise<DayState> 
     }
   }
 
+  // The full answer lists are only revealed once the player has finished the day.
+  const tables = finished
+    ? day.prompts.map((prompt) => {
+        const shares = blendShares(prompt, data.counts.get(prompt.slot) ?? new Map());
+        const mine = mine_.get(prompt.slot);
+        const rows = prompt.answers
+          .map((a) => ({ name: a.name, p: shares.p.get(a.id)!, mine: a.id === mine }))
+          .sort((x, y) => y.p - x.p)
+          .map(({ name, p, mine }) => ({ name, pct: pct(p), mine }));
+        return { slot: prompt.slot, question: prompt.text, rows };
+      })
+    : null;
+
   return {
     n,
     todayN,
@@ -178,6 +187,8 @@ async function dayState(env: Env, n: number, device: string): Promise<DayState> 
     total,
     wagerCap: wagerCap(total),
     percentile,
+    startingBank: STARTING_BANK,
+    tables,
   };
 }
 

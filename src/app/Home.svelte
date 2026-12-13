@@ -1,6 +1,7 @@
 <script lang="ts">
   import type { DayState } from '../shared/api.ts';
   import type { HistoryEntry } from './lib/storage.ts';
+  import { sfx } from './lib/sound.ts';
 
   let {
     day,
@@ -22,7 +23,10 @@
 </script>
 
 <section class="hero rise">
-  <div class="emblem" aria-hidden="true"><span class="sheep">🐑</span><span class="lantern">🏮</span></div>
+  <div class="emblem">
+    <button class="emoji sheep" onclick={sfx.baa} aria-label="Baa">🐑</button>
+    <button class="emoji lantern" onclick={sfx.chime} aria-label="Chime">🏮</button>
+  </div>
   <h1>Herd <span class="or">or</span> Hermit</h1>
   <p class="tag">Five questions a day. Sometimes you want the answer everyone gives. Sometimes you want the one nobody does.</p>
 </section>
@@ -38,7 +42,7 @@
       <div class="label">streak · best {streak.best}</div>
     </div>
   </div>
-  <button class="play" onclick={() => onPlay()}>
+  <button class="play" onclick={() => (sfx.tap(), onPlay())}>
     {todayDone ? "See today's result" : started ? 'Continue' : 'Play today'}
   </button>
   <button class="link" onclick={onHelp}>How to play</button>
@@ -63,7 +67,10 @@
 
 <style>
   .hero { text-align: center; color: #fff; padding: 2.5rem 0 1.5rem; }
-  .emblem { font-size: 3rem; display: flex; justify-content: center; gap: 0.25rem; }
+  .emblem { display: flex; justify-content: center; gap: 0.5rem; }
+  .emoji { font-size: 3.4rem; background: none; box-shadow: none; padding: 0.2rem; }
+  .emoji:active:not(:disabled) { transform: scale(0.85); box-shadow: none; }
+  h1 { animation: pop-in 0.7s 0.1s cubic-bezier(0.2, 0.9, 0.3, 1.3) both; text-shadow: 0 4px 24px rgba(0, 0, 0, 0.3); }
   .sheep { animation: bob 3s ease-in-out infinite; display: inline-block; }
   .lantern { animation: glow 3s ease-in-out infinite; display: inline-block; }
   h1 { font-size: 2.8rem; margin: 0.3rem 0; }
@@ -72,7 +79,8 @@
   .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
   .big { font-size: 2rem; font-weight: 800; }
   .stat { text-align: right; }
-  .play { width: 100%; font-size: 1.1rem; padding: 1rem; background: #2a3358; color: #fff; }
+  .play { width: 100%; font-size: 1.15rem; padding: 1.05rem; background: linear-gradient(90deg, #3d8a4a, #6b5bd6 55%, #f3b34c); color: #fff; box-shadow: 0 5px 0 #3a2f8f; animation: breathe 2.6s ease-in-out infinite; }
+  @keyframes breathe { 50% { transform: scale(1.03); } }
   .archive { margin-top: 1rem; }
   .archive h3 { margin: 0; }
   .small { font-size: 0.85rem; margin: 0.25rem 0 0.75rem; }

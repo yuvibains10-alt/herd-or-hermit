@@ -13,7 +13,8 @@
       <li><b>🏮 Hermit:</b> give a real answer almost nobody gives.</li>
       <li><b>🎲 Your call</b> (question 5): pick Herd or Hermit yourself. Double points, plus 20% if you pick the one fewer players chose.</li>
     </ul>
-    <p>Before each question you see a <b>hint</b> and <b>stake points</b>. Score 50 to break even, 100 to double your stake, 0 to lose it.</p>
+    <p>You start each day with <b>100 points</b>. Before each question you see a <b>hint</b> and can stake some of your points. Score 50 to break even, 100 to double your stake, 0 to lose it.</p>
+    <p>After all five, see every answer people gave and search the lists.</p>
     <p>Answers must be on our list. Typos in longer words get fixed, and you can retry as often as you like.</p>
     <p class="muted">Scores are live while the day runs and lock in at midnight UK time.</p>
     <button onclick={onClose}>Let's play</button>

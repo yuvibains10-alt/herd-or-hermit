@@ -3,17 +3,20 @@
   --muted: #5c6675;
   --card: #fffdf6;
   --line: rgba(29, 36, 48, 0.12);
-  --accent: #3d7a46;
+  --accent: #6b5bd6;
   --accent-ink: #fff;
-  --bg: linear-gradient(180deg, #2a3358 0%, #4b4a7a 55%, #c98a6a 100%);
-  --herd: #3d7a46;
+  --accent-shadow: #4a3db0;
+  --herd: #3d8a4a;
+  --herd-shadow: #2a6334;
   --hermit: #f3b34c;
-  --bad: #c2453a;
+  --hermit-shadow: #c47f1a;
+  --bad: #d0473a;
   --good: #2f8f52;
-  --radius: 18px;
+  --radius: 22px;
   font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   color: var(--ink);
   -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
 }
 
 * { box-sizing: border-box; }
@@ -22,45 +25,39 @@ html, body { margin: 0; min-height: 100%; }
 
 body {
   min-height: 100dvh;
-  background: var(--bg);
-  background-attachment: fixed;
-  transition: background 0.8s ease, color 0.4s ease;
+  background: #232b52;
+  overflow-x: hidden;
 }
 
-/* Meadow for the Herd, night sky for the Hermit, dusk in between. */
-body.mode-crowd {
-  --bg: linear-gradient(180deg, #bfe3f2 0%, #e8f4d9 55%, #9fcf7c 100%);
-  --accent: var(--herd);
-}
-body.mode-niche {
-  --bg: radial-gradient(circle at 70% 12%, #3a3f6e 0%, #141a33 45%, #0b0f20 100%);
-  --accent: var(--hermit);
-  --accent-ink: #1b1405;
-}
+body.mode-crowd { --accent: var(--herd); --accent-shadow: var(--herd-shadow); }
+body.mode-niche { --accent: var(--hermit); --accent-shadow: var(--hermit-shadow); --accent-ink: #2a1a00; }
 
 h1, h2, h3, .display { font-family: 'Fraunces', Georgia, serif; letter-spacing: -0.01em; }
 
+/* Chunky, springy buttons with a pressed-down shadow. */
 button {
   font: inherit;
   cursor: pointer;
   border: 0;
   border-radius: 999px;
-  padding: 0.85rem 1.4rem;
+  padding: 0.9rem 1.4rem;
   font-weight: 700;
   background: var(--accent);
   color: var(--accent-ink);
-  transition: transform 0.12s ease, filter 0.2s ease, background 0.4s ease;
+  box-shadow: 0 5px 0 var(--accent-shadow);
+  transition: transform 0.12s cubic-bezier(0.3, 1.6, 0.6, 1), box-shadow 0.12s ease, background 0.5s ease, filter 0.2s;
 }
-button:hover { filter: brightness(1.06); }
-button:active { transform: scale(0.97); }
+button:hover:not(:disabled) { filter: brightness(1.06); transform: translateY(-1px); }
+button:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 1px 0 var(--accent-shadow); }
 button:disabled { opacity: 0.5; cursor: default; }
-button.ghost { background: transparent; color: inherit; border: 1.5px solid var(--line); }
-button.link { background: none; padding: 0.4rem; color: var(--muted); font-weight: 500; text-decoration: underline; }
+button.ghost { background: rgba(255, 255, 255, 0.6); color: var(--ink); border: 1.5px solid var(--line); box-shadow: 0 3px 0 var(--line); }
+button.link { background: none; box-shadow: none; padding: 0.4rem; color: var(--muted); font-weight: 500; text-decoration: underline; }
+button.link:active { transform: none; }
 
 .wrap {
   max-width: 480px;
   margin: 0 auto;
-  padding: max(1rem, env(safe-area-inset-top)) 1rem max(1.5rem, env(safe-area-inset-bottom));
+  padding: max(1rem, env(safe-area-inset-top)) 1rem max(5rem, env(safe-area-inset-bottom));
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
@@ -69,28 +66,50 @@ button.link { background: none; padding: 0.4rem; color: var(--muted); font-weigh
 .card {
   background: var(--card);
   border-radius: var(--radius);
-  padding: 1.25rem;
-  box-shadow: 0 10px 40px rgba(10, 14, 30, 0.18);
+  padding: 1.35rem;
+  box-shadow: 0 2px 0 rgba(255, 255, 255, 0.8) inset, 0 18px 50px rgba(10, 14, 30, 0.28), 0 4px 0 rgba(10, 14, 30, 0.08);
 }
 
 .muted { color: var(--muted); }
 .center { text-align: center; }
 .row { display: flex; gap: 0.6rem; align-items: center; }
 .grow { flex: 1; }
-.stack > * + * { margin-top: 0.8rem; }
+.stack > * + * { margin-top: 0.85rem; }
+.card.stack > button { width: 100%; }
 
 @keyframes shake {
   10%, 90% { transform: translateX(-1px); }
   20%, 80% { transform: translateX(3px); }
-  30%, 50%, 70% { transform: translateX(-6px); }
-  40%, 60% { transform: translateX(6px); }
+  30%, 50%, 70% { transform: translateX(-7px); }
+  40%, 60% { transform: translateX(7px); }
 }
 .shake { animation: shake 0.45s both; }
 
-@keyframes rise {
-  from { opacity: 0; transform: translateY(12px); }
-  to { opacity: 1; transform: none; }
+/* Cards spring in from below. */
+@keyframes pop-in {
+  0% { opacity: 0; transform: translateY(26px) scale(0.94); }
+  60% { opacity: 1; transform: translateY(-4px) scale(1.01); }
+  100% { opacity: 1; transform: none; }
 }
-.rise { animation: rise 0.45s ease both; }
+.rise { animation: pop-in 0.55s cubic-bezier(0.2, 0.9, 0.3, 1.2) both; }
 
-.card.stack > button { width: 100%; }
+/* Confetti and floating score labels (added by lib/fx.ts). */
+.confetti-layer { position: fixed; inset: 0; pointer-events: none; z-index: 50; overflow: hidden; }
+.confetti-layer i {
+  position: absolute; width: 9px; height: 14px; border-radius: 2px;
+  animation: confetti 1.8s cubic-bezier(0.2, 0.7, 0.4, 1) forwards;
+}
+@keyframes confetti {
+  0% { transform: translate(0, 0) rotate(0); opacity: 1; }
+  70% { opacity: 1; }
+  100% { transform: translate(var(--dx), calc(var(--dy) + 520px)) rotate(var(--r)); opacity: 0; }
+}
+.float-text {
+  position: fixed; transform: translate(-50%, 0); font: 800 1.6rem 'Fraunces', Georgia, serif; pointer-events: none; z-index: 60;
+  text-shadow: 0 2px 0 rgba(255, 255, 255, 0.8); animation: float-up 1.2s ease-out forwards;
+}
+@keyframes float-up { to { transform: translate(-50%, -70px) scale(1.2); opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

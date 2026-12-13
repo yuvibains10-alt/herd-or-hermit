@@ -88,7 +88,8 @@ describe('scoring', () => {
     expect(wagerResult(40, 50)).toBe(0);
     expect(wagerResult(40, 100)).toBe(40);
     expect(wagerResult(40, 0)).toBe(-40);
-    expect(wagerCap(10)).toBe(50);
+    expect(wagerCap(10)).toBe(10);
+    expect(wagerCap(0)).toBe(0);
     expect(wagerCap(300)).toBe(300);
   });
   it('doubles prompt 5 and adds the brave bonus', () => {

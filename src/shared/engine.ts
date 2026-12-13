@@ -116,9 +116,12 @@ export function wagerResult(wager: number, base: number): number {
   return Math.round((wager * (base - 50)) / 50);
 }
 
-/** The most a player may stake: their running total, or 50 if that's higher. */
+/** Every day starts with this many points in the bank. */
+export const STARTING_BANK = 100;
+
+/** The most a player may stake: only what they have. */
 export function wagerCap(runningTotal: number): number {
-  return Math.max(50, runningTotal);
+  return Math.max(0, runningTotal);
 }
 
 /** True when the chosen mode was picked by fewer players than the other (a "brave pick"). */
