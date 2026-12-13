@@ -7,7 +7,8 @@ export interface SlotInfo {
   hint: string;
 }
 
-export interface TopAnswer {
+/** One row of an end-of-day answer table. */
+export interface AnswerRow {
   name: string;
   pct: number;
   mine: boolean;
@@ -30,7 +31,6 @@ export interface SlotProgress {
     pct: number; // blended share of players giving this answer, in percent
     sameCount: number; // real players who gave it today (including you)
     tier: Tier;
-    top: TopAnswer[];
   };
 }
 
@@ -46,6 +46,9 @@ export interface DayState {
   total: number;
   wagerCap: number;
   percentile: number | null; // share of finished players you beat, 0-100, once you finish
+  startingBank: number;
+  /** Every answer with its share, per question. Only sent once the player has finished the day. */
+  tables: { slot: number; question: string; rows: AnswerRow[] }[] | null;
 }
 
 export interface StartRequest {

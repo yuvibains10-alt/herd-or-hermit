@@ -24,7 +24,7 @@ The full design is in the game design doc (Claude Doc shared with the project).
 - Each answer's share is `(live count + 100 × seed share) / (players + 100)`, so the first players of a day are scored against realistic estimates, not an empty board.
 - **Herd:** `100 × share / top share`. **Hermit:** a log scale from the top answer (5) to the rarest answer on the list (100).
 - Question 5 is doubled, plus 20% if you picked the mode fewer players chose.
-- **Wager:** stake up to your total (or 50). Result = `stake × (score − 50) / 50`.
+- **Wager:** every day starts with 100 points, and you can stake up to what you have. Result = `stake × (score − 50) / 50`.
 - Scores are recalculated from live counts on every view, so they settle as players arrive and lock in when the day ends at midnight UK time.
 
 ### Autocorrect
