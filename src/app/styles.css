@@ -1,0 +1,96 @@
+:root {
+  --ink: #1d2430;
+  --muted: #5c6675;
+  --card: #fffdf6;
+  --line: rgba(29, 36, 48, 0.12);
+  --accent: #3d7a46;
+  --accent-ink: #fff;
+  --bg: linear-gradient(180deg, #2a3358 0%, #4b4a7a 55%, #c98a6a 100%);
+  --herd: #3d7a46;
+  --hermit: #f3b34c;
+  --bad: #c2453a;
+  --good: #2f8f52;
+  --radius: 18px;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; min-height: 100%; }
+
+body {
+  min-height: 100dvh;
+  background: var(--bg);
+  background-attachment: fixed;
+  transition: background 0.8s ease, color 0.4s ease;
+}
+
+/* Meadow for the Herd, night sky for the Hermit, dusk in between. */
+body.mode-crowd {
+  --bg: linear-gradient(180deg, #bfe3f2 0%, #e8f4d9 55%, #9fcf7c 100%);
+  --accent: var(--herd);
+}
+body.mode-niche {
+  --bg: radial-gradient(circle at 70% 12%, #3a3f6e 0%, #141a33 45%, #0b0f20 100%);
+  --accent: var(--hermit);
+  --accent-ink: #1b1405;
+}
+
+h1, h2, h3, .display { font-family: 'Fraunces', Georgia, serif; letter-spacing: -0.01em; }
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.85rem 1.4rem;
+  font-weight: 700;
+  background: var(--accent);
+  color: var(--accent-ink);
+  transition: transform 0.12s ease, filter 0.2s ease, background 0.4s ease;
+}
+button:hover { filter: brightness(1.06); }
+button:active { transform: scale(0.97); }
+button:disabled { opacity: 0.5; cursor: default; }
+button.ghost { background: transparent; color: inherit; border: 1.5px solid var(--line); }
+button.link { background: none; padding: 0.4rem; color: var(--muted); font-weight: 500; text-decoration: underline; }
+
+.wrap {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: max(1rem, env(safe-area-inset-top)) 1rem max(1.5rem, env(safe-area-inset-bottom));
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  box-shadow: 0 10px 40px rgba(10, 14, 30, 0.18);
+}
+
+.muted { color: var(--muted); }
+.center { text-align: center; }
+.row { display: flex; gap: 0.6rem; align-items: center; }
+.grow { flex: 1; }
+.stack > * + * { margin-top: 0.8rem; }
+
+@keyframes shake {
+  10%, 90% { transform: translateX(-1px); }
+  20%, 80% { transform: translateX(3px); }
+  30%, 50%, 70% { transform: translateX(-6px); }
+  40%, 60% { transform: translateX(6px); }
+}
+.shake { animation: shake 0.45s both; }
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+.rise { animation: rise 0.45s ease both; }
+
+.card.stack > button { width: 100%; }

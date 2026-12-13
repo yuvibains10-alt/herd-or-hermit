@@ -1,0 +1,3430 @@
+{
+  "day": 3,
+  "prompts": [
+    {
+      "slot": 1,
+      "target": "crowd",
+      "hint": "Family game night",
+      "text": "Name a board game",
+      "answers": [
+        {
+          "name": "Monopoly",
+          "aliases": [],
+          "seed": 300
+        },
+        {
+          "name": "Scrabble",
+          "aliases": [],
+          "seed": 120
+        },
+        {
+          "name": "Chess",
+          "aliases": [],
+          "seed": 120
+        },
+        {
+          "name": "Cluedo",
+          "aliases": [
+            "clue"
+          ],
+          "seed": 80
+        },
+        {
+          "name": "Snakes and Ladders",
+          "aliases": [
+            "chutes and ladders",
+            "snakes n ladders"
+          ],
+          "seed": 40
+        },
+        {
+          "name": "Trivial Pursuit",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Checkers",
+          "aliases": [
+            "draughts"
+          ],
+          "seed": 40
+        },
+        {
+          "name": "Risk",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Ludo",
+          "aliases": [
+            "parcheesi",
+            "pachisi",
+            "parchisi"
+          ],
+          "seed": 20
+        },
+        {
+          "name": "Connect Four",
+          "aliases": [
+            "connect 4"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Battleship",
+          "aliases": [
+            "battleships"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "The Game of Life",
+          "aliases": [
+            "game of life",
+            "life"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Operation",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Guess Who",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Mouse Trap",
+          "aliases": [
+            "mousetrap"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Backgammon",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Catan",
+          "aliases": [
+            "settlers of catan",
+            "the settlers of catan",
+            "settlers"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Pictionary",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Sorry!",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Candy Land",
+          "aliases": [
+            "candyland"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Hungry Hippos",
+          "aliases": [
+            "hungry hungry hippos"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Go",
+          "aliases": [
+            "weiqi",
+            "baduk"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Mahjong",
+          "aliases": [
+            "mah jong",
+            "mahjongg",
+            "mah-jongg"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Othello",
+          "aliases": [
+            "reversi"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Ticket to Ride",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Carcassonne",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Pandemic",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Stratego",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Mastermind",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Chinese Checkers",
+          "aliases": [
+            "chinese chequers",
+            "sternhalma"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Nine Men's Morris",
+          "aliases": [
+            "morris"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Mancala",
+          "aliases": [
+            "oware",
+            "bao"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Axis & Allies",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Diplomacy",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Balderdash",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Articulate",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cranium",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rummikub",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Azul",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Wingspan",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Splendor",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Agricola",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Terraforming Mars",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Gloomhaven",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Codenames",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dixit",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "King of Tokyo",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Small World",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Puerto Rico",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Power Grid",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Talisman",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "HeroQuest",
+          "aliases": [
+            "hero quest"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Scotland Yard",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kingdomino",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Blokus",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Trouble",
+          "aliases": [
+            "frustration",
+            "pop-o-matic trouble"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Sequence",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Shogi",
+          "aliases": [
+            "japanese chess"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Xiangqi",
+          "aliases": [
+            "chinese chess"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Halma",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pay Day",
+          "aliases": [
+            "payday"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Mall Madness",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hotels",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Upwords",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Boggle",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Yahtzee",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Jenga",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Twister",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Kerplunk",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Buckaroo",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Downfall",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Game of Thrones Board Game",
+          "aliases": [
+            "a game of thrones"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Arkham Horror",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Betrayal at House on the Hill",
+          "aliases": [
+            "betrayal"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Root",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Everdell",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Scythe",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Brass",
+          "aliases": [
+            "brass birmingham"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Cascadia",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Monopoly Deal",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Labyrinth",
+          "aliases": [
+            "the amazing labyrinth"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Ouija",
+          "aliases": [
+            "ouija board"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Escape from Colditz",
+          "aliases": [
+            "colditz"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Hare and Tortoise",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fox and Geese",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Senet",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Patolli",
+          "aliases": [],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "target": "niche",
+      "hint": "Up in the air",
+      "text": "Name a bird",
+      "answers": [
+        {
+          "name": "Robin",
+          "aliases": [],
+          "seed": 120
+        },
+        {
+          "name": "Eagle",
+          "aliases": [
+            "bald eagle",
+            "golden eagle"
+          ],
+          "seed": 80
+        },
+        {
+          "name": "Pigeon",
+          "aliases": [],
+          "seed": 50
+        },
+        {
+          "name": "Owl",
+          "aliases": [
+            "barn owl",
+            "tawny owl",
+            "snowy owl",
+            "little owl"
+          ],
+          "seed": 50
+        },
+        {
+          "name": "Parrot",
+          "aliases": [],
+          "seed": 50
+        },
+        {
+          "name": "Sparrow",
+          "aliases": [
+            "house sparrow"
+          ],
+          "seed": 40
+        },
+        {
+          "name": "Blackbird",
+          "aliases": [],
+          "seed": 25
+        },
+        {
+          "name": "Crow",
+          "aliases": [
+            "carrion crow"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Penguin",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Seagull",
+          "aliases": [
+            "gull",
+            "herring gull"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Swan",
+          "aliases": [
+            "mute swan"
+          ],
+          "seed": 25
+        },
+        {
+          "name": "Duck",
+          "aliases": [],
+          "seed": 25
+        },
+        {
+          "name": "Flamingo",
+          "aliases": [],
+          "seed": 25
+        },
+        {
+          "name": "Ostrich",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Blue Tit",
+          "aliases": [
+            "bluetit"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Hawk",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Falcon",
+          "aliases": [
+            "peregrine",
+            "peregrine falcon"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Kestrel",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Buzzard",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Vulture",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Condor",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Red Kite",
+          "aliases": [
+            "kite"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Osprey",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Hen Harrier",
+          "aliases": [
+            "harrier"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Goshawk",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sparrowhawk",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Magpie",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Jay",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Jackdaw",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Rook",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Raven",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Starling",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Wren",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Thrush",
+          "aliases": [
+            "song thrush",
+            "mistle thrush"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Nightingale",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Skylark",
+          "aliases": [
+            "lark"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Swallow",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Swift",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "House Martin",
+          "aliases": [
+            "martin",
+            "sand martin"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Kingfisher",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Woodpecker",
+          "aliases": [
+            "green woodpecker",
+            "great spotted woodpecker"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Hummingbird",
+          "aliases": [
+            "humming bird"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Toucan",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Macaw",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Cockatoo",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Budgie",
+          "aliases": [
+            "budgerigar"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Parakeet",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Cockatiel",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Canary",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Goldfinch",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Chaffinch",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Bullfinch",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Greenfinch",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Finch",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Great Tit",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Coal Tit",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Long-tailed Tit",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chickadee",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Cardinal",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Blue Jay",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Bluebird",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Oriole",
+          "aliases": [
+            "baltimore oriole"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Mockingbird",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Roadrunner",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Pelican",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Heron",
+          "aliases": [
+            "grey heron",
+            "great blue heron"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Egret",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Stork",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Crane",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Ibis",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Spoonbill",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Puffin",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Albatross",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Cormorant",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Gannet",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Kittiwake",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tern",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Guillemot",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Razorbill",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pheasant",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Partridge",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Grouse",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Quail",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Turkey",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Chicken",
+          "aliases": [
+            "hen",
+            "rooster",
+            "cockerel"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Goose",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Peacock",
+          "aliases": [
+            "peafowl",
+            "peahen"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Emu",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Cassowary",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Kiwi",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Rhea",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dodo",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Moorhen",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Coot",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mallard",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Teal",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Eider",
+          "aliases": [
+            "eider duck"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Lapwing",
+          "aliases": [
+            "peewit",
+            "green plover"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Plover",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Curlew",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Snipe",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Woodcock",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sandpiper",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Oystercatcher",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Avocet",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dunnock",
+          "aliases": [
+            "hedge sparrow"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Nuthatch",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Treecreeper",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Goldcrest",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Yellowhammer",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Wagtail",
+          "aliases": [
+            "pied wagtail",
+            "grey wagtail"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Pipit",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Redstart",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Wheatear",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Stonechat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fieldfare",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Redwing",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Waxwing",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cuckoo",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Nightjar",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hoopoe",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bee-eater",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kookaburra",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Lyrebird",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bird of Paradise",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hornbill",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mynah",
+          "aliases": [
+            "myna",
+            "mynah bird"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Lovebird",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kakapo",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kea",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Weaver",
+          "aliases": [
+            "weaver bird"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Secretary Bird",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Shoebill",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Marabou",
+          "aliases": [
+            "marabou stork"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Hoatzin",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Quetzal",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tanager",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Grackle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Meadowlark",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Warbler",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Junco",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Flycatcher",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Shrike",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Loon",
+          "aliases": [
+            "diver"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Grebe",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Frigatebird",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Booby",
+          "aliases": [
+            "blue-footed booby",
+            "blue footed booby"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Petrel",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Shearwater",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Skua",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dove",
+          "aliases": [
+            "turtle dove",
+            "collared dove"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Wood Pigeon",
+          "aliases": [
+            "woodpigeon"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Bunting",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Linnet",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Siskin",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Crossbill",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chough",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bittern",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Water Rail",
+          "aliases": [
+            "rail"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Corncrake",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Capercaillie",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ptarmigan",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Guinea Fowl",
+          "aliases": [
+            "guineafowl"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Sunbird",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Galah",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rosella",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lorikeet",
+          "aliases": [
+            "rainbow lorikeet"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Merlin",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hobby",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Roller",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Turaco",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Purple Martin",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cowbird",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bobolink",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Whip-poor-will",
+          "aliases": [
+            "whippoorwill"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Killdeer",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Phoebe",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Vireo",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Towhee",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Nene",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hawfinch",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Brambling",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dipper",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kingbird",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bustard",
+          "aliases": [
+            "great bustard"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Jacana",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Avadavat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Drongo",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bulbul",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tui",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Takahe",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Weka",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pukeko",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Black Grouse",
+          "aliases": [
+            "blackcock"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Wigeon",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pintail",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Shoveler",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Goldeneye",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Merganser",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Smew",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Puffbird",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Black Kite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Harpy Eagle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Seriema",
+          "aliases": [],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "target": "niche",
+      "hint": "Flavour boost",
+      "text": "Name a herb or spice",
+      "answers": [
+        {
+          "name": "Pepper",
+          "aliases": [
+            "black pepper",
+            "peppercorn"
+          ],
+          "seed": 90
+        },
+        {
+          "name": "Basil",
+          "aliases": [
+            "thai basil",
+            "sweet basil"
+          ],
+          "seed": 80
+        },
+        {
+          "name": "Cinnamon",
+          "aliases": [],
+          "seed": 60
+        },
+        {
+          "name": "Oregano",
+          "aliases": [
+            "oreganum"
+          ],
+          "seed": 40
+        },
+        {
+          "name": "Thyme",
+          "aliases": [
+            "lemon thyme"
+          ],
+          "seed": 40
+        },
+        {
+          "name": "Rosemary",
+          "aliases": [],
+          "seed": 40
+        },
+        {
+          "name": "Parsley",
+          "aliases": [
+            "flat leaf parsley",
+            "curly parsley"
+          ],
+          "seed": 40
+        },
+        {
+          "name": "Mint",
+          "aliases": [
+            "spearmint",
+            "peppermint"
+          ],
+          "seed": 35
+        },
+        {
+          "name": "Paprika",
+          "aliases": [
+            "smoked paprika"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Cumin",
+          "aliases": [
+            "jeera"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Coriander",
+          "aliases": [
+            "cilantro"
+          ],
+          "seed": 20
+        },
+        {
+          "name": "Ginger",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Garlic",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Turmeric",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Chilli",
+          "aliases": [
+            "chili",
+            "chilli powder",
+            "chili powder",
+            "chile",
+            "chilli flakes",
+            "chili flakes",
+            "red pepper flakes"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Sage",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Dill",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Nutmeg",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Clove",
+          "aliases": [],
+          "seed": 12
+        },
+        {
+          "name": "Cayenne",
+          "aliases": [
+            "cayenne pepper"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Chive",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Bay Leaf",
+          "aliases": [
+            "bay",
+            "laurel"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Tarragon",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Saffron",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Cardamom",
+          "aliases": [
+            "cardamon",
+            "cardomom"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Curry Powder",
+          "aliases": [
+            "curry"
+          ],
+          "seed": 6
+        },
+        {
+          "name": "Allspice",
+          "aliases": [
+            "pimento",
+            "jamaica pepper"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Star Anise",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Anise",
+          "aliases": [
+            "aniseed"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Fennel",
+          "aliases": [
+            "fennel seed"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Mustard",
+          "aliases": [
+            "mustard seed"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Vanilla",
+          "aliases": [
+            "vanilla pod",
+            "vanilla bean"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Marjoram",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Lemongrass",
+          "aliases": [
+            "lemon grass"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Garam Masala",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Fenugreek",
+          "aliases": [
+            "methi"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Sumac",
+          "aliases": [
+            "sumach"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Za'atar",
+          "aliases": [
+            "zatar",
+            "zahtar"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Juniper",
+          "aliases": [
+            "juniper berry"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Caraway",
+          "aliases": [
+            "caraway seed"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Celery Seed",
+          "aliases": [
+            "celery salt"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Poppy Seed",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sesame",
+          "aliases": [
+            "sesame seed"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Nigella",
+          "aliases": [
+            "nigella seed",
+            "black onion seed",
+            "kalonji",
+            "black cumin"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Asafoetida",
+          "aliases": [
+            "hing",
+            "asafetida"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Mace",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lovage",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chervil",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sorrel",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Borage",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lemon Balm",
+          "aliases": [
+            "melissa"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Lemon Verbena",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Savory",
+          "aliases": [
+            "summer savory",
+            "winter savory"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Hyssop",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Angelica",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rue",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Shiso",
+          "aliases": [
+            "perilla"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Curry Leaf",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kaffir Lime Leaf",
+          "aliases": [
+            "makrut lime leaf",
+            "lime leaf"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Galangal",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Wasabi",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Horseradish",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sichuan Pepper",
+          "aliases": [
+            "szechuan pepper",
+            "szechwan pepper"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Pink Peppercorn",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "White Pepper",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Five Spice",
+          "aliases": [
+            "chinese five spice"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Ras el Hanout",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Herbes de Provence",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mixed Spice",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pumpkin Spice",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mixed Herbs",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chipotle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Harissa",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Baharat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Berbere",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dukkah",
+          "aliases": [
+            "duqqa"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Annatto",
+          "aliases": [
+            "achiote"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Amchur",
+          "aliases": [
+            "amchoor",
+            "mango powder"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Tamarind",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Grains of Paradise",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Long Pepper",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cubeb",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ajwain",
+          "aliases": [
+            "carom seed",
+            "carom"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Epazote",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Liquorice Root",
+          "aliases": [
+            "licorice root",
+            "licorice",
+            "liquorice"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Chamomile",
+          "aliases": [
+            "camomile"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Lavender",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pandan",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cassia",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mahleb",
+          "aliases": [
+            "mahlab"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Black Cardamom",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bouquet Garni",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Onion Powder",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Garlic Powder",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ancho",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Aleppo Pepper",
+          "aliases": [
+            "pul biber"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Pimenton",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cajun Seasoning",
+          "aliases": [
+            "cajun spice"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Jerk Seasoning",
+          "aliases": [
+            "jerk spice"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Old Bay",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Panch Phoron",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chaat Masala",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Shichimi",
+          "aliases": [
+            "shichimi togarashi"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Gochugaru",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Wild Garlic",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Culantro",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Stevia",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Catnip",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Watercress",
+          "aliases": [],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "target": "crowd",
+      "hint": "Country life",
+      "text": "Name a farm animal",
+      "answers": [
+        {
+          "name": "Cow",
+          "aliases": [
+            "cattle",
+            "dairy cow",
+            "calf",
+            "heifer"
+          ],
+          "seed": 300
+        },
+        {
+          "name": "Pig",
+          "aliases": [
+            "hog",
+            "swine",
+            "piglet",
+            "sow",
+            "boar"
+          ],
+          "seed": 200
+        },
+        {
+          "name": "Sheep",
+          "aliases": [
+            "lamb",
+            "ewe",
+            "ram"
+          ],
+          "seed": 150
+        },
+        {
+          "name": "Chicken",
+          "aliases": [
+            "hen",
+            "rooster",
+            "cockerel",
+            "chick"
+          ],
+          "seed": 130
+        },
+        {
+          "name": "Horse",
+          "aliases": [
+            "stallion",
+            "mare",
+            "foal",
+            "shire horse"
+          ],
+          "seed": 80
+        },
+        {
+          "name": "Goat",
+          "aliases": [
+            "billy goat",
+            "nanny goat"
+          ],
+          "seed": 50
+        },
+        {
+          "name": "Duck",
+          "aliases": [
+            "duckling"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Bull",
+          "aliases": [
+            "steer",
+            "bullock"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Donkey",
+          "aliases": [
+            "ass",
+            "jackass"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Pony",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Turkey",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Goose",
+          "aliases": [
+            "gander"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Llama",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Alpaca",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Rabbit",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Ox",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Buffalo",
+          "aliases": [
+            "water buffalo"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Mule",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Dog",
+          "aliases": [
+            "sheepdog",
+            "farm dog",
+            "collie"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Cat",
+          "aliases": [
+            "barn cat",
+            "farm cat"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Guinea Fowl",
+          "aliases": [
+            "guineafowl"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Quail",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Emu",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ostrich",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Yak",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bison",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bee",
+          "aliases": [
+            "honey bee",
+            "honeybee"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Pheasant",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Deer",
+          "aliases": [
+            "red deer"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Reindeer",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Camel",
+          "aliases": [
+            "dromedary"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Pigeon",
+          "aliases": [
+            "dove"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Ferret",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hinny",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Zebu",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Silkworm",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Snail",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Peacock",
+          "aliases": [
+            "peafowl",
+            "peahen"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Guinea Pig",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mink",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rhea",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Partridge",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Worm",
+          "aliases": [
+            "earthworm"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Barn Owl",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mouse",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fish",
+          "aliases": [
+            "trout",
+            "salmon",
+            "catfish",
+            "tilapia"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Frog",
+          "aliases": [],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "target": "choice",
+      "hint": "Under the waves",
+      "text": "Name a sea creature",
+      "answers": [
+        {
+          "name": "Shark",
+          "aliases": [],
+          "seed": 200
+        },
+        {
+          "name": "Dolphin",
+          "aliases": [
+            "bottlenose dolphin"
+          ],
+          "seed": 150
+        },
+        {
+          "name": "Whale",
+          "aliases": [],
+          "seed": 150
+        },
+        {
+          "name": "Octopus",
+          "aliases": [],
+          "seed": 80
+        },
+        {
+          "name": "Jellyfish",
+          "aliases": [
+            "jelly fish"
+          ],
+          "seed": 60
+        },
+        {
+          "name": "Starfish",
+          "aliases": [
+            "sea star"
+          ],
+          "seed": 50
+        },
+        {
+          "name": "Crab",
+          "aliases": [],
+          "seed": 50
+        },
+        {
+          "name": "Turtle",
+          "aliases": [
+            "sea turtle",
+            "green turtle",
+            "leatherback",
+            "loggerhead"
+          ],
+          "seed": 40
+        },
+        {
+          "name": "Seal",
+          "aliases": [
+            "grey seal",
+            "harbour seal",
+            "common seal"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Lobster",
+          "aliases": [],
+          "seed": 25
+        },
+        {
+          "name": "Seahorse",
+          "aliases": [
+            "sea horse"
+          ],
+          "seed": 25
+        },
+        {
+          "name": "Squid",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Stingray",
+          "aliases": [
+            "ray",
+            "sting ray"
+          ],
+          "seed": 20
+        },
+        {
+          "name": "Clownfish",
+          "aliases": [
+            "clown fish",
+            "nemo"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Orca",
+          "aliases": [
+            "killer whale"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Shrimp",
+          "aliases": [
+            "prawn"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Fish",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Blue Whale",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Great White Shark",
+          "aliases": [
+            "great white"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Manta Ray",
+          "aliases": [
+            "manta"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Eel",
+          "aliases": [
+            "conger",
+            "conger eel"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Moray Eel",
+          "aliases": [
+            "moray"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Sea Lion",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Walrus",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Narwhal",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Beluga",
+          "aliases": [
+            "beluga whale",
+            "white whale"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Humpback Whale",
+          "aliases": [
+            "humpback"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Sperm Whale",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Oyster",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Mussel",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Clam",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Scallop",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Cockle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Whelk",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Limpet",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Barnacle",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Sea Urchin",
+          "aliases": [
+            "urchin"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Sea Cucumber",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Sea Anemone",
+          "aliases": [
+            "anemone"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Coral",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Sea Sponge",
+          "aliases": [
+            "sponge"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Krill",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Plankton",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Cuttlefish",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Nautilus",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Sea Slug",
+          "aliases": [
+            "nudibranch"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Hammerhead Shark",
+          "aliases": [
+            "hammerhead"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Tiger Shark",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Whale Shark",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Basking Shark",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mako Shark",
+          "aliases": [
+            "mako"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Bull Shark",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Nurse Shark",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Swordfish",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Marlin",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Sailfish",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tuna",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Salmon",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Cod",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Haddock",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mackerel",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Herring",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sardine",
+          "aliases": [
+            "pilchard"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Anchovy",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Plaice",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sole",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Halibut",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Turbot",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Flounder",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pufferfish",
+          "aliases": [
+            "puffer fish",
+            "blowfish",
+            "fugu",
+            "puffer"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Angelfish",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Lionfish",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Barracuda",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Grouper",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Snapper",
+          "aliases": [
+            "red snapper"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Sea Bass",
+          "aliases": [
+            "bass"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Monkfish",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Anglerfish",
+          "aliases": [
+            "angler fish"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Flying Fish",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Sunfish",
+          "aliases": [
+            "mola",
+            "mola mola",
+            "ocean sunfish"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Parrotfish",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Wrasse",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Blue Tang",
+          "aliases": [
+            "dory"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Stonefish",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Oarfish",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Coelacanth",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Remora",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sea Otter",
+          "aliases": [
+            "otter"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Manatee",
+          "aliases": [
+            "sea cow"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Dugong",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Porpoise",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Elephant Seal",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Leopard Seal",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Penguin",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Sea Snake",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sea Dragon",
+          "aliases": [
+            "leafy sea dragon"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Hermit Crab",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "King Crab",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Horseshoe Crab",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mantis Shrimp",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Langoustine",
+          "aliases": [
+            "scampi",
+            "dublin bay prawn"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Portuguese Man o' War",
+          "aliases": [
+            "man o war",
+            "man of war",
+            "portuguese man of war"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Box Jellyfish",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Brittle Star",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sand Dollar",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Giant Squid",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Grey Whale",
+          "aliases": [
+            "gray whale"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Minke Whale",
+          "aliases": [
+            "minke"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Fin Whale",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pilot Whale",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bowhead Whale",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cookiecutter Shark",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Goblin Shark",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Greenland Shark",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dogfish",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Skate",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sea Pen",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sea Squirt",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lamprey",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hagfish",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Gulper Eel",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Viperfish",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lanternfish",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Blobfish",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Triggerfish",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Butterflyfish",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Damselfish",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pipefish",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Garfish",
+          "aliases": [
+            "gar"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Flatfish",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Moon Jellyfish",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Spider Crab",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Velvet Crab",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Crayfish",
+          "aliases": [
+            "crawfish",
+            "rock lobster",
+            "spiny lobster"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Conch",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Periwinkle",
+          "aliases": [
+            "winkle"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Abalone",
+          "aliases": [
+            "ormer"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Cowrie",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sea Snail",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Comb Jelly",
+          "aliases": [],
+          "seed": 1
+        }
+      ]
+    }
+  ]
+}

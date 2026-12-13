@@ -1,0 +1,3224 @@
+{
+  "day": 6,
+  "prompts": [
+    {
+      "slot": 1,
+      "target": "niche",
+      "hint": "In the shed",
+      "text": "Name a tool you might keep in a toolbox",
+      "answers": [
+        {
+          "name": "Hammer",
+          "aliases": [
+            "claw hammer"
+          ],
+          "seed": 300
+        },
+        {
+          "name": "Screwdriver",
+          "aliases": [
+            "phillips screwdriver",
+            "flathead screwdriver",
+            "flat head screwdriver"
+          ],
+          "seed": 200
+        },
+        {
+          "name": "Spanner",
+          "aliases": [
+            "wrench"
+          ],
+          "seed": 120
+        },
+        {
+          "name": "Saw",
+          "aliases": [
+            "handsaw",
+            "hand saw"
+          ],
+          "seed": 100
+        },
+        {
+          "name": "Drill",
+          "aliases": [
+            "power drill",
+            "electric drill",
+            "cordless drill"
+          ],
+          "seed": 80
+        },
+        {
+          "name": "Pliers",
+          "aliases": [
+            "plier"
+          ],
+          "seed": 50
+        },
+        {
+          "name": "Tape Measure",
+          "aliases": [
+            "measuring tape"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Spirit Level",
+          "aliases": [
+            "level"
+          ],
+          "seed": 25
+        },
+        {
+          "name": "Chisel",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Axe",
+          "aliases": [
+            "ax"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Mallet",
+          "aliases": [
+            "rubber mallet"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Hacksaw",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Allen Key",
+          "aliases": [
+            "hex key",
+            "allen wrench"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Stanley Knife",
+          "aliases": [
+            "utility knife",
+            "box cutter",
+            "craft knife"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Crowbar",
+          "aliases": [
+            "pry bar",
+            "jemmy",
+            "wrecking bar"
+          ],
+          "seed": 6
+        },
+        {
+          "name": "File",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Sandpaper",
+          "aliases": [
+            "glasspaper"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Socket Set",
+          "aliases": [
+            "socket",
+            "socket wrench",
+            "ratchet"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Chainsaw",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Adjustable Spanner",
+          "aliases": [
+            "adjustable wrench",
+            "monkey wrench",
+            "shifter"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Clamp",
+          "aliases": [
+            "g-clamp",
+            "c-clamp",
+            "g clamp",
+            "c clamp"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Vice",
+          "aliases": [
+            "vise"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Torch",
+          "aliases": [
+            "flashlight"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Wire Cutters",
+          "aliases": [
+            "wire cutter",
+            "side cutters"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Nail Gun",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Staple Gun",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Soldering Iron",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Plane",
+          "aliases": [
+            "hand plane",
+            "wood plane"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Jigsaw",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Angle Grinder",
+          "aliases": [
+            "grinder"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Sander",
+          "aliases": [
+            "orbital sander",
+            "belt sander"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Sledgehammer",
+          "aliases": [
+            "sledge"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Paintbrush",
+          "aliases": [
+            "paint brush"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Duct Tape",
+          "aliases": [
+            "gaffer tape",
+            "duck tape"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Glue Gun",
+          "aliases": [
+            "hot glue gun"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Square",
+          "aliases": [
+            "try square",
+            "tri-square",
+            "set square"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Circular Saw",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Pencil",
+          "aliases": [
+            "carpenter's pencil",
+            "carpenters pencil"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Ruler",
+          "aliases": [
+            "steel rule"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Ladder",
+          "aliases": [
+            "step ladder",
+            "stepladder"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Blowtorch",
+          "aliases": [
+            "blow torch"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Plunger",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Scissors",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Wire Strippers",
+          "aliases": [
+            "wire stripper"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Pipe Wrench",
+          "aliases": [
+            "stillson"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Spokeshave",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rasp",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bradawl",
+          "aliases": [
+            "awl"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Router",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mitre Saw",
+          "aliases": [
+            "miter saw",
+            "chop saw"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Coping Saw",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fretsaw",
+          "aliases": [
+            "fret saw"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Tenon Saw",
+          "aliases": [
+            "back saw"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Stud Finder",
+          "aliases": [
+            "stud detector"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Multimeter",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Voltage Tester",
+          "aliases": [
+            "test screwdriver"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Torque Wrench",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pipe Cutter",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tin Snips",
+          "aliases": [
+            "snips",
+            "aviation snips"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Bolt Cutters",
+          "aliases": [
+            "bolt cutter"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Pincers",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mole Grips",
+          "aliases": [
+            "vice grips",
+            "vise grips",
+            "locking pliers"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Needle-nose Pliers",
+          "aliases": [
+            "long nose pliers"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Multi-tool",
+          "aliases": [
+            "leatherman",
+            "multitool"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Swiss Army Knife",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Putty Knife",
+          "aliases": [
+            "scraper",
+            "filling knife"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Paint Roller",
+          "aliases": [
+            "roller"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Caulking Gun",
+          "aliases": [
+            "caulk gun",
+            "sealant gun"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Nail Punch",
+          "aliases": [
+            "nail set"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Centre Punch",
+          "aliases": [
+            "center punch"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Countersink",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Drill Bit",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hole Saw",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tap and Die",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Wire Brush",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hatchet",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chalk Line",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Plumb Bob",
+          "aliases": [
+            "plumb line"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Calipers",
+          "aliases": [
+            "caliper",
+            "callipers"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Micrometer",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Feeler Gauge",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Laser Level",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Impact Driver",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rivet Gun",
+          "aliases": [
+            "riveter",
+            "pop rivet gun"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Heat Gun",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Welder",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Car Jack",
+          "aliases": [
+            "jack"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Trowel",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pocket Knife",
+          "aliases": [
+            "penknife"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Ball-peen Hammer",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Club Hammer",
+          "aliases": [
+            "lump hammer"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Box Spanner",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tyre Lever",
+          "aliases": [
+            "tire lever"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Hand Drill",
+          "aliases": [
+            "brace and bit"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Screw Extractor",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mitre Box",
+          "aliases": [
+            "miter box"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Bevel",
+          "aliases": [
+            "sliding bevel"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Marking Gauge",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Scribe",
+          "aliases": [
+            "scriber"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Pipe Bender",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Oil Can",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Grease Gun",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Magnetic Pickup Tool",
+          "aliases": [
+            "magnetic pickup"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Tweezers",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Reciprocating Saw",
+          "aliases": [
+            "sabre saw",
+            "sawzall"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Band Saw",
+          "aliases": [
+            "bandsaw"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Table Saw",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Nibbler",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Nut Driver",
+          "aliases": [
+            "nutdriver"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Safety Goggles",
+          "aliases": [
+            "goggles"
+          ],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "target": "crowd",
+      "hint": "Plugged in",
+      "text": "Name an appliance you'd find in a kitchen",
+      "answers": [
+        {
+          "name": "Fridge",
+          "aliases": [
+            "refrigerator",
+            "refridgerator",
+            "icebox",
+            "fridge freezer",
+            "fridge-freezer"
+          ],
+          "seed": 250
+        },
+        {
+          "name": "Microwave",
+          "aliases": [
+            "microwave oven"
+          ],
+          "seed": 200
+        },
+        {
+          "name": "Oven",
+          "aliases": [
+            "cooker",
+            "stove",
+            "range",
+            "range cooker"
+          ],
+          "seed": 150
+        },
+        {
+          "name": "Toaster",
+          "aliases": [],
+          "seed": 120
+        },
+        {
+          "name": "Kettle",
+          "aliases": [
+            "electric kettle"
+          ],
+          "seed": 100
+        },
+        {
+          "name": "Dishwasher",
+          "aliases": [
+            "dish washer"
+          ],
+          "seed": 60
+        },
+        {
+          "name": "Blender",
+          "aliases": [
+            "liquidiser",
+            "liquidizer",
+            "smoothie maker",
+            "nutribullet"
+          ],
+          "seed": 40
+        },
+        {
+          "name": "Coffee Machine",
+          "aliases": [
+            "coffee maker",
+            "espresso machine",
+            "bean to cup",
+            "coffee pot",
+            "nespresso",
+            "percolator"
+          ],
+          "seed": 40
+        },
+        {
+          "name": "Freezer",
+          "aliases": [
+            "deep freeze",
+            "chest freezer"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Air Fryer",
+          "aliases": [
+            "airfryer"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Mixer",
+          "aliases": [
+            "stand mixer",
+            "kitchenaid",
+            "hand mixer",
+            "food mixer",
+            "electric whisk"
+          ],
+          "seed": 20
+        },
+        {
+          "name": "Food Processor",
+          "aliases": [
+            "magimix"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Slow Cooker",
+          "aliases": [
+            "crock pot",
+            "crockpot"
+          ],
+          "seed": 12
+        },
+        {
+          "name": "Hob",
+          "aliases": [
+            "cooktop",
+            "stovetop",
+            "induction hob"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Washing Machine",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Pressure Cooker",
+          "aliases": [
+            "instant pot"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Rice Cooker",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Juicer",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Bread Maker",
+          "aliases": [
+            "breadmaker",
+            "bread machine"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Deep Fat Fryer",
+          "aliases": [
+            "deep fryer",
+            "chip fryer"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Tumble Dryer",
+          "aliases": [
+            "dryer"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Toastie Maker",
+          "aliases": [
+            "sandwich toaster",
+            "sandwich maker",
+            "panini press",
+            "breville"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Grill",
+          "aliases": [
+            "george foreman",
+            "health grill"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Can Opener",
+          "aliases": [
+            "electric can opener",
+            "tin opener"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Waffle Maker",
+          "aliases": [
+            "waffle iron"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Garbage Disposal",
+          "aliases": [
+            "waste disposal",
+            "disposal"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Extractor Fan",
+          "aliases": [
+            "extractor hood",
+            "cooker hood",
+            "range hood"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Hand Blender",
+          "aliases": [
+            "stick blender",
+            "immersion blender"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Mini Oven",
+          "aliases": [
+            "toaster oven",
+            "countertop oven"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Wine Cooler",
+          "aliases": [
+            "wine fridge"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Ice Maker",
+          "aliases": [
+            "ice machine"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "SodaStream",
+          "aliases": [
+            "soda stream",
+            "soda maker"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Popcorn Maker",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ice Cream Maker",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Yoghurt Maker",
+          "aliases": [
+            "yogurt maker"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Dehydrator",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sous Vide",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Milk Frother",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Egg Boiler",
+          "aliases": [
+            "egg cooker"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Steamer",
+          "aliases": [
+            "food steamer"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Halogen Oven",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Boiling Water Tap",
+          "aliases": [
+            "instant hot water tap",
+            "quooker",
+            "hot water dispenser"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Electric Knife",
+          "aliases": [
+            "electric carving knife"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Coffee Grinder",
+          "aliases": [
+            "spice grinder"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Kitchen Scales",
+          "aliases": [
+            "scale",
+            "digital scales"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Pizza Oven",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Electric Griddle",
+          "aliases": [
+            "griddle"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Hot Plate",
+          "aliases": [
+            "hotplate"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Aga",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Water Cooler",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Warming Drawer",
+          "aliases": [
+            "plate warmer"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Pasta Maker",
+          "aliases": [
+            "pasta machine"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Crepe Maker",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chocolate Fountain",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fondue Set",
+          "aliases": [
+            "fondue"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Raclette Grill",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Electric Wok",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Soup Maker",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hot Water Urn",
+          "aliases": [
+            "urn",
+            "tea urn"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Rotisserie",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Smoker",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Vacuum Sealer",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Radio",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Television",
+          "aliases": [
+            "tv"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Thermomix",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Doughnut Maker",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Egg Poacher",
+          "aliases": [
+            "poacher"
+          ],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "target": "crowd",
+      "hint": "First thing in the morning",
+      "text": "Name a breakfast cereal",
+      "answers": [
+        {
+          "name": "Cornflakes",
+          "aliases": [
+            "corn flakes",
+            "kellogg's corn flakes",
+            "kelloggs corn flakes"
+          ],
+          "seed": 200
+        },
+        {
+          "name": "Cheerios",
+          "aliases": [],
+          "seed": 150
+        },
+        {
+          "name": "Weetabix",
+          "aliases": [
+            "weetbix",
+            "weet-bix"
+          ],
+          "seed": 120
+        },
+        {
+          "name": "Frosties",
+          "aliases": [
+            "frosted flakes"
+          ],
+          "seed": 100
+        },
+        {
+          "name": "Coco Pops",
+          "aliases": [
+            "cocoa krispies",
+            "coco krispies",
+            "choco krispies",
+            "cocoa pops"
+          ],
+          "seed": 60
+        },
+        {
+          "name": "Rice Krispies",
+          "aliases": [
+            "rice bubbles",
+            "rice crispies"
+          ],
+          "seed": 60
+        },
+        {
+          "name": "Porridge",
+          "aliases": [
+            "oatmeal",
+            "oats",
+            "porridge oats"
+          ],
+          "seed": 50
+        },
+        {
+          "name": "Shreddies",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Muesli",
+          "aliases": [
+            "bircher"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Granola",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Special K",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Lucky Charms",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Froot Loops",
+          "aliases": [
+            "fruit loops"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Shredded Wheat",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Crunchy Nut",
+          "aliases": [
+            "crunchy nut cornflakes"
+          ],
+          "seed": 20
+        },
+        {
+          "name": "Cinnamon Toast Crunch",
+          "aliases": [
+            "curiously cinnamon"
+          ],
+          "seed": 20
+        },
+        {
+          "name": "Cap'n Crunch",
+          "aliases": [
+            "captain crunch"
+          ],
+          "seed": 20
+        },
+        {
+          "name": "Honey Nut Cheerios",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Bran Flakes",
+          "aliases": [
+            "branflakes"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Cocoa Puffs",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "All-Bran",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Fruit 'n Fibre",
+          "aliases": [
+            "fruit and fibre"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Frosted Mini-Wheats",
+          "aliases": [
+            "mini wheats",
+            "mini-wheats"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Raisin Bran",
+          "aliases": [
+            "sultana bran"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Trix",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Fruity Pebbles",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Sugar Puffs",
+          "aliases": [
+            "honey monster puffs",
+            "honey monster"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Golden Grahams",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Chex",
+          "aliases": [
+            "rice chex",
+            "corn chex",
+            "wheat chex"
+          ],
+          "seed": 6
+        },
+        {
+          "name": "Apple Jacks",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Ready Brek",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Cookie Crisp",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Reese's Puffs",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Wheaties",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Honey Bunches of Oats",
+          "aliases": [
+            "honey bunches"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Corn Pops",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Krave",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Alpen",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Weetos",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Grape-Nuts",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Cocoa Pebbles",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Honey Smacks",
+          "aliases": [
+            "smacks"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Kix",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Cini Minis",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Nesquik",
+          "aliases": [
+            "nesquik cereal"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Life",
+          "aliases": [
+            "life cereal"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Cream of Wheat",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Count Chocula",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Golden Nuggets",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Jordans",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Honey Loops",
+          "aliases": [
+            "honey nut loops"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Puffed Rice",
+          "aliases": [
+            "puffed wheat"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Grits",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Crispix",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Oatibix",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dorset Cereals",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Golden Crisp",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Total",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Quaker Oat Squares",
+          "aliases": [
+            "oat squares"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Oreo O's",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Clusters",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fiber One",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kashi",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "French Toast Crunch",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Frankenberry",
+          "aliases": [
+            "franken berry"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Boo Berry",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Waffle Crisp",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Product 19",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Smart Start",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cracklin' Oat Bran",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Coco Shreddies",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Frosted Shreddies",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Optivita",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Just Right",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Country Store",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Malt-O-Meal",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Peanut Butter Crunch",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Coco Rocks",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bran Buds",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Smorz",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cinnamon Grahams",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Basic 4",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Weetabix Minis",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ricicles",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Start",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Puffa Puffa Rice",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Nutri-Grain",
+          "aliases": [
+            "nutrigrain"
+          ],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "target": "niche",
+      "hint": "Italian night",
+      "text": "Name a type of pasta",
+      "answers": [
+        {
+          "name": "Spaghetti",
+          "aliases": [
+            "spagetti",
+            "spaghetti pasta"
+          ],
+          "seed": 250
+        },
+        {
+          "name": "Penne",
+          "aliases": [],
+          "seed": 120
+        },
+        {
+          "name": "Fusilli",
+          "aliases": [
+            "rotini",
+            "fussili"
+          ],
+          "seed": 80
+        },
+        {
+          "name": "Macaroni",
+          "aliases": [
+            "elbow macaroni",
+            "elbows",
+            "mac"
+          ],
+          "seed": 70
+        },
+        {
+          "name": "Lasagne",
+          "aliases": [
+            "lasagna"
+          ],
+          "seed": 60
+        },
+        {
+          "name": "Farfalle",
+          "aliases": [
+            "bow tie",
+            "bowtie",
+            "bow tie pasta"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Ravioli",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Tagliatelle",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Linguine",
+          "aliases": [
+            "linguini"
+          ],
+          "seed": 25
+        },
+        {
+          "name": "Tortellini",
+          "aliases": [],
+          "seed": 25
+        },
+        {
+          "name": "Fettuccine",
+          "aliases": [
+            "fettucine",
+            "fettuccini",
+            "fettucini"
+          ],
+          "seed": 25
+        },
+        {
+          "name": "Rigatoni",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Conchiglie",
+          "aliases": [
+            "shells",
+            "pasta shells",
+            "shell pasta"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Cannelloni",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Gnocchi",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Orzo",
+          "aliases": [
+            "risoni"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Vermicelli",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Pappardelle",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Angel Hair",
+          "aliases": [
+            "capellini",
+            "capelli d'angelo"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Orecchiette",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Ziti",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Bucatini",
+          "aliases": [
+            "perciatelli"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Tortelloni",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Paccheri",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Manicotti",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Anelli",
+          "aliases": [
+            "hoops",
+            "spaghetti hoops"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Couscous",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Cappelletti",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Agnolotti",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Gemelli",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Campanelle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Radiatori",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rotelle",
+          "aliases": [
+            "wagon wheels",
+            "ruote"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Ditalini",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mafalde",
+          "aliases": [
+            "mafaldine"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Trofie",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cavatelli",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Strozzapreti",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Casarecce",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Garganelli",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tagliolini",
+          "aliases": [
+            "taglierini"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Spaghettini",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fregola",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Stelline",
+          "aliases": [
+            "stars"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Alphabet Pasta",
+          "aliases": [
+            "alphabetti",
+            "alfabeto",
+            "alphabet"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Lumache",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Conchiglioni",
+          "aliases": [
+            "giant shells"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Pastina",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Acini di Pepe",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bigoli",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pici",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mezze Maniche",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Calamarata",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Gigli",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cavatappi",
+          "aliases": [
+            "cellentani"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Tortiglioni",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pipe Rigate",
+          "aliases": [
+            "pipe"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Malloreddus",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Culurgiones",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mezzelune",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Corzetti",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Scialatielli",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Spätzle",
+          "aliases": [
+            "spaetzle"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Fideo",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mostaccioli",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sedanini",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fiori",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lasagnette",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ditali",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Maltagliati",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lorighittas",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sacchettini",
+          "aliases": [
+            "sacchetti"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Fagottini",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Anolini",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pansotti",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Caramelle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chitarra",
+          "aliases": [
+            "spaghetti alla chitarra"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Lagane",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Busiate",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tripoline",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Reginette",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mezzi Rigatoni",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Trenette",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Vermicelloni",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Zitoni",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Candele",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fileja",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Stringozzi",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Umbricelli",
+          "aliases": [],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "target": "choice",
+      "hint": "Getting dressed",
+      "text": "Name an item of clothing",
+      "answers": [
+        {
+          "name": "T-shirt",
+          "aliases": [
+            "tshirt",
+            "tee",
+            "tee shirt"
+          ],
+          "seed": 150
+        },
+        {
+          "name": "Jeans",
+          "aliases": [
+            "denims"
+          ],
+          "seed": 120
+        },
+        {
+          "name": "Trousers",
+          "aliases": [
+            "pants",
+            "slacks"
+          ],
+          "seed": 80
+        },
+        {
+          "name": "Shirt",
+          "aliases": [],
+          "seed": 80
+        },
+        {
+          "name": "Jumper",
+          "aliases": [
+            "sweater",
+            "pullover"
+          ],
+          "seed": 60
+        },
+        {
+          "name": "Dress",
+          "aliases": [],
+          "seed": 70
+        },
+        {
+          "name": "Sock",
+          "aliases": [],
+          "seed": 60
+        },
+        {
+          "name": "Skirt",
+          "aliases": [],
+          "seed": 50
+        },
+        {
+          "name": "Hat",
+          "aliases": [],
+          "seed": 40
+        },
+        {
+          "name": "Coat",
+          "aliases": [],
+          "seed": 40
+        },
+        {
+          "name": "Jacket",
+          "aliases": [],
+          "seed": 40
+        },
+        {
+          "name": "Shoe",
+          "aliases": [],
+          "seed": 40
+        },
+        {
+          "name": "Shorts",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Hoodie",
+          "aliases": [
+            "hoody",
+            "hooded top"
+          ],
+          "seed": 25
+        },
+        {
+          "name": "Scarf",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Glove",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Underwear",
+          "aliases": [
+            "underpants",
+            "knickers",
+            "undies",
+            "smalls"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Pyjamas",
+          "aliases": [
+            "pajamas",
+            "pjs",
+            "jammies"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Tie",
+          "aliases": [
+            "necktie"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Suit",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Bra",
+          "aliases": [
+            "brassiere"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Cardigan",
+          "aliases": [
+            "cardi"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Blouse",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Belt",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Boot",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Trainer",
+          "aliases": [
+            "sneaker",
+            "running shoe"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Cap",
+          "aliases": [
+            "baseball cap"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Leggings",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Boxers",
+          "aliases": [
+            "boxer shorts"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Briefs",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Dressing Gown",
+          "aliases": [
+            "bathrobe",
+            "robe"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Vest",
+          "aliases": [
+            "tank top",
+            "singlet",
+            "undershirt"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Tracksuit",
+          "aliases": [
+            "track suit",
+            "sweatsuit"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Tights",
+          "aliases": [
+            "pantyhose"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Sandal",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Swimsuit",
+          "aliases": [
+            "swimming costume",
+            "bathing suit",
+            "cossie",
+            "one-piece"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Bikini",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Sweatshirt",
+          "aliases": [
+            "sweat top"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Joggers",
+          "aliases": [
+            "jogging bottoms",
+            "sweatpants",
+            "trackies",
+            "tracksuit bottoms"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Blazer",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Slipper",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Beanie",
+          "aliases": [
+            "bobble hat",
+            "woolly hat",
+            "toque"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Raincoat",
+          "aliases": [
+            "mac",
+            "mackintosh",
+            "cagoule",
+            "kagool"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Waistcoat",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Bow Tie",
+          "aliases": [
+            "bowtie"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Flip-flop",
+          "aliases": [
+            "flipflop",
+            "jandal"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "High Heel",
+          "aliases": [
+            "stiletto",
+            "heels"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Kilt",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Dungarees",
+          "aliases": [
+            "overalls"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Onesie",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Polo Shirt",
+          "aliases": [
+            "polo"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Fleece",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Welly",
+          "aliases": [
+            "wellington",
+            "wellington boot",
+            "gumboot",
+            "rain boot"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Gilet",
+          "aliases": [
+            "bodywarmer",
+            "body warmer"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Stocking",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Swimming Trunks",
+          "aliases": [
+            "trunks",
+            "swim shorts",
+            "board shorts"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Anorak",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Parka",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Poncho",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Shawl",
+          "aliases": [
+            "pashmina"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Beret",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Mitten",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Jumpsuit",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Crop Top",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Turtleneck",
+          "aliases": [
+            "polo neck",
+            "roll neck"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Puffer Jacket",
+          "aliases": [
+            "puffer",
+            "down jacket",
+            "puffa"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Leather Jacket",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Tuxedo",
+          "aliases": [
+            "tux",
+            "dinner jacket"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Gown",
+          "aliases": [
+            "ball gown",
+            "evening gown"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Nightie",
+          "aliases": [
+            "nightgown",
+            "nightdress"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Chinos",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Apron",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Cape",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cloak",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sarong",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kimono",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sari",
+          "aliases": [
+            "saree"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Bowler Hat",
+          "aliases": [
+            "bowler",
+            "derby hat"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Top Hat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fedora",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Trilby",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Panama Hat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sombrero",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Balaclava",
+          "aliases": [
+            "ski mask"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Earmuffs",
+          "aliases": [
+            "earmuff"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Boiler Suit",
+          "aliases": [
+            "coveralls"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Romper",
+          "aliases": [
+            "playsuit"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Leotard",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Corset",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Petticoat",
+          "aliases": [
+            "slip",
+            "underskirt"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Camisole",
+          "aliases": [
+            "cami"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Bomber Jacket",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Denim Jacket",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Trench Coat",
+          "aliases": [
+            "trench"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Duffel Coat",
+          "aliases": [
+            "duffle coat"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Peacoat",
+          "aliases": [
+            "pea coat"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Overcoat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Windbreaker",
+          "aliases": [
+            "windcheater"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Cargo Pants",
+          "aliases": [
+            "cargo trousers",
+            "cargos"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Culottes",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Capri Pants",
+          "aliases": [
+            "capris",
+            "pedal pushers"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Tutu",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Toga",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tunic",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Smock",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kaftan",
+          "aliases": [
+            "caftan"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Hijab",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Turban",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bandana",
+          "aliases": [
+            "bandanna"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Headband",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cravat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pinafore",
+          "aliases": [
+            "pinny"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Lederhosen",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dirndl",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cummerbund",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Braces",
+          "aliases": [
+            "suspenders"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Thong",
+          "aliases": [
+            "g-string"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Babygrow",
+          "aliases": [
+            "babygro",
+            "sleepsuit"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Clog",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Moccasin",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Loafer",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Brogue",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Espadrille",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Croc",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Plimsoll",
+          "aliases": [
+            "pump"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Legwarmer",
+          "aliases": [
+            "leg warmer"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Snood",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Visor",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Wetsuit",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bolero",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bodysuit",
+          "aliases": [
+            "body"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Cheongsam",
+          "aliases": [
+            "qipao"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Abaya",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Burqa",
+          "aliases": [
+            "burka"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Kurta",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hanbok",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Garter",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sports Bra",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lingerie",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Negligee",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sweater Vest",
+          "aliases": [
+            "sleeveless jumper"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Hot Pants",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Miniskirt",
+          "aliases": [
+            "mini skirt"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Maxi Dress",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sundress",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Jodhpurs",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Breeches",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Gaiters",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mule",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Flat Cap",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Deerstalker",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bucket Hat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cowboy Hat",
+          "aliases": [
+            "stetson"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Cowboy Boot",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ugg Boot",
+          "aliases": [
+            "ugg"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Lab Coat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Smoking Jacket",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Shrug",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Twinset",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ao Dai",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lungi",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dhoti",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dashiki",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Serape",
+          "aliases": [],
+          "seed": 1
+        }
+      ]
+    }
+  ]
+}

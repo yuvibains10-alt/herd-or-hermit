@@ -1,0 +1,2990 @@
+{
+  "day": 2,
+  "prompts": [
+    {
+      "slot": 1,
+      "target": "niche",
+      "hint": "Across the pond",
+      "text": "Name a US state",
+      "answers": [
+        {
+          "name": "California",
+          "aliases": [
+            "cali",
+            "ca"
+          ],
+          "seed": 100
+        },
+        {
+          "name": "Texas",
+          "aliases": [
+            "tx"
+          ],
+          "seed": 90
+        },
+        {
+          "name": "Florida",
+          "aliases": [
+            "fl"
+          ],
+          "seed": 80
+        },
+        {
+          "name": "New York",
+          "aliases": [
+            "ny",
+            "new york state"
+          ],
+          "seed": 80
+        },
+        {
+          "name": "Alaska",
+          "aliases": [
+            "ak"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Hawaii",
+          "aliases": [
+            "hawai",
+            "hi"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Ohio",
+          "aliases": [
+            "oh"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Washington",
+          "aliases": [
+            "washington state",
+            "wa"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Nevada",
+          "aliases": [
+            "nv"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Arizona",
+          "aliases": [
+            "az"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Colorado",
+          "aliases": [
+            "co"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Georgia",
+          "aliases": [
+            "ga"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Illinois",
+          "aliases": [
+            "il"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Michigan",
+          "aliases": [
+            "mi"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Massachusetts",
+          "aliases": [
+            "massachusets",
+            "massachussetts",
+            "massachussets",
+            "mass",
+            "ma"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Utah",
+          "aliases": [
+            "ut"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Oregon",
+          "aliases": [
+            "or"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Kansas",
+          "aliases": [
+            "ks"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Montana",
+          "aliases": [
+            "mt"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Louisiana",
+          "aliases": [
+            "la"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Tennessee",
+          "aliases": [
+            "tennesee",
+            "tenessee",
+            "tennessy",
+            "tn"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Kentucky",
+          "aliases": [
+            "ky"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Virginia",
+          "aliases": [
+            "va"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Alabama",
+          "aliases": [
+            "al"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "North Carolina",
+          "aliases": [
+            "nc"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "South Carolina",
+          "aliases": [
+            "sc"
+          ],
+          "seed": 6
+        },
+        {
+          "name": "Pennsylvania",
+          "aliases": [
+            "pensylvania",
+            "pennsylvannia",
+            "pa"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "New Jersey",
+          "aliases": [
+            "nj"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Mississippi",
+          "aliases": [
+            "missisippi",
+            "mississipi",
+            "missisipi",
+            "ms"
+          ],
+          "seed": 6
+        },
+        {
+          "name": "Missouri",
+          "aliases": [
+            "mo"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Oklahoma",
+          "aliases": [
+            "ok"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Iowa",
+          "aliases": [
+            "ia"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Nebraska",
+          "aliases": [
+            "ne"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Minnesota",
+          "aliases": [
+            "mn"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Wisconsin",
+          "aliases": [
+            "wi"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Indiana",
+          "aliases": [
+            "in"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Arkansas",
+          "aliases": [
+            "ar"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Idaho",
+          "aliases": [
+            "id"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Wyoming",
+          "aliases": [
+            "wy"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "North Dakota",
+          "aliases": [
+            "nd"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "South Dakota",
+          "aliases": [
+            "sd"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "New Mexico",
+          "aliases": [
+            "nm"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Maine",
+          "aliases": [
+            "me"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Vermont",
+          "aliases": [
+            "vt"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "New Hampshire",
+          "aliases": [
+            "nh"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Connecticut",
+          "aliases": [
+            "conneticut",
+            "connecticutt",
+            "ct"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Rhode Island",
+          "aliases": [
+            "ri"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Delaware",
+          "aliases": [
+            "de"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Maryland",
+          "aliases": [
+            "md"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "West Virginia",
+          "aliases": [
+            "wv"
+          ],
+          "seed": 3
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "target": "crowd",
+      "hint": "Paint box",
+      "text": "Name a colour",
+      "answers": [
+        {
+          "name": "Red",
+          "aliases": [],
+          "seed": 280
+        },
+        {
+          "name": "Blue",
+          "aliases": [],
+          "seed": 250
+        },
+        {
+          "name": "Green",
+          "aliases": [],
+          "seed": 120
+        },
+        {
+          "name": "Yellow",
+          "aliases": [],
+          "seed": 80
+        },
+        {
+          "name": "Purple",
+          "aliases": [],
+          "seed": 60
+        },
+        {
+          "name": "Orange",
+          "aliases": [],
+          "seed": 50
+        },
+        {
+          "name": "Pink",
+          "aliases": [],
+          "seed": 50
+        },
+        {
+          "name": "Black",
+          "aliases": [],
+          "seed": 40
+        },
+        {
+          "name": "White",
+          "aliases": [],
+          "seed": 25
+        },
+        {
+          "name": "Brown",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Grey",
+          "aliases": [
+            "gray"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Violet",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Indigo",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Turquoise",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Gold",
+          "aliases": [
+            "golden"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Silver",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Navy",
+          "aliases": [
+            "navy blue"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Maroon",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Burgundy",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Teal",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Beige",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Cream",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Magenta",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Cyan",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Lilac",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Lavender",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Scarlet",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Crimson",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Aqua",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Peach",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mauve",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lime",
+          "aliases": [
+            "lime green"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Olive",
+          "aliases": [
+            "olive green"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Khaki",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tan",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ivory",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Coral",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Salmon",
+          "aliases": [
+            "salmon pink"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Fuchsia",
+          "aliases": [
+            "fuschia",
+            "fushia"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Cerise",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ochre",
+          "aliases": [
+            "ocher"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Mustard",
+          "aliases": [
+            "mustard yellow"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Amber",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bronze",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Copper",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rust",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Terracotta",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Emerald",
+          "aliases": [
+            "emerald green"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Jade",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sage",
+          "aliases": [
+            "sage green"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Mint",
+          "aliases": [
+            "mint green"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Chartreuse",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Aquamarine",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cobalt",
+          "aliases": [
+            "cobalt blue"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Azure",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cerulean",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sapphire",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Royal Blue",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sky Blue",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Baby Blue",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ultramarine",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Periwinkle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Plum",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Aubergine",
+          "aliases": [
+            "eggplant"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Puce",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Magnolia",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Taupe",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sepia",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Charcoal",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Slate",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Vermilion",
+          "aliases": [
+            "vermillion"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Carmine",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ruby",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rose",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Blush",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hot Pink",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Champagne",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fawn",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Buff",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chocolate",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chestnut",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mahogany",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Auburn",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ginger",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Saffron",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lemon",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Canary Yellow",
+          "aliases": [
+            "canary"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Primrose",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Orchid",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Amethyst",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pewter",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Gunmetal",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ecru",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sand",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Burnt Orange",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tangerine",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Apricot",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bottle Green",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Forest Green",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Racing Green",
+          "aliases": [
+            "british racing green"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Denim",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Duck Egg",
+          "aliases": [
+            "duck egg blue"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Eau de Nil",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Celadon",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Viridian",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Prussian Blue",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Midnight Blue",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Electric Blue",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cornflower Blue",
+          "aliases": [
+            "cornflower"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Off-White",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cinnamon",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Raspberry",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Burnt Sienna",
+          "aliases": [
+            "sienna"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Umber",
+          "aliases": [
+            "raw umber",
+            "burnt umber"
+          ],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "target": "niche",
+      "hint": "Best in show",
+      "text": "Name a dog breed",
+      "answers": [
+        {
+          "name": "Labrador",
+          "aliases": [
+            "lab",
+            "labrador retriever"
+          ],
+          "seed": 150
+        },
+        {
+          "name": "Golden Retriever",
+          "aliases": [
+            "golden"
+          ],
+          "seed": 60
+        },
+        {
+          "name": "German Shepherd",
+          "aliases": [
+            "alsatian",
+            "gsd",
+            "german shepard"
+          ],
+          "seed": 60
+        },
+        {
+          "name": "Poodle",
+          "aliases": [
+            "toy poodle",
+            "miniature poodle",
+            "standard poodle"
+          ],
+          "seed": 40
+        },
+        {
+          "name": "Bulldog",
+          "aliases": [
+            "english bulldog",
+            "british bulldog"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "French Bulldog",
+          "aliases": [
+            "frenchie"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Pug",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Beagle",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Chihuahua",
+          "aliases": [
+            "chiwawa",
+            "chihuaua",
+            "chiuaua"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Dachshund",
+          "aliases": [
+            "sausage dog",
+            "wiener dog",
+            "daschund",
+            "dachshound",
+            "doxie",
+            "daschshund"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Jack Russell",
+          "aliases": [
+            "jack russell terrier",
+            "jack russel",
+            "parson russell"
+          ],
+          "seed": 25
+        },
+        {
+          "name": "Border Collie",
+          "aliases": [],
+          "seed": 25
+        },
+        {
+          "name": "Rottweiler",
+          "aliases": [
+            "rottie",
+            "rotweiler"
+          ],
+          "seed": 20
+        },
+        {
+          "name": "Husky",
+          "aliases": [
+            "siberian husky"
+          ],
+          "seed": 25
+        },
+        {
+          "name": "Staffordshire Bull Terrier",
+          "aliases": [
+            "staffie",
+            "staffy",
+            "staffordshire",
+            "staffy bull terrier"
+          ],
+          "seed": 20
+        },
+        {
+          "name": "Cocker Spaniel",
+          "aliases": [
+            "cocker"
+          ],
+          "seed": 20
+        },
+        {
+          "name": "Springer Spaniel",
+          "aliases": [
+            "english springer",
+            "springer",
+            "english springer spaniel"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Yorkshire Terrier",
+          "aliases": [
+            "yorkie"
+          ],
+          "seed": 20
+        },
+        {
+          "name": "Boxer",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Dalmatian",
+          "aliases": [
+            "dalmation"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Shih Tzu",
+          "aliases": [
+            "shitzu",
+            "shitsu"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Great Dane",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Corgi",
+          "aliases": [
+            "welsh corgi",
+            "pembroke welsh corgi",
+            "cardigan welsh corgi"
+          ],
+          "seed": 12
+        },
+        {
+          "name": "Greyhound",
+          "aliases": [],
+          "seed": 12
+        },
+        {
+          "name": "Whippet",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Pit Bull",
+          "aliases": [
+            "pitbull",
+            "american pit bull terrier"
+          ],
+          "seed": 12
+        },
+        {
+          "name": "Doberman",
+          "aliases": [
+            "dobermann",
+            "doberman pinscher"
+          ],
+          "seed": 12
+        },
+        {
+          "name": "Rough Collie",
+          "aliases": [
+            "collie",
+            "lassie"
+          ],
+          "seed": 6
+        },
+        {
+          "name": "Bichon Frise",
+          "aliases": [
+            "bichon"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Cavalier King Charles Spaniel",
+          "aliases": [
+            "cavalier",
+            "king charles spaniel",
+            "cavalier king charles"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Maltese",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Pomeranian",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Schnauzer",
+          "aliases": [
+            "miniature schnauzer",
+            "giant schnauzer"
+          ],
+          "seed": 6
+        },
+        {
+          "name": "St Bernard",
+          "aliases": [
+            "saint bernard"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Newfoundland",
+          "aliases": [
+            "newfie"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Bernese Mountain Dog",
+          "aliases": [
+            "bernese"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Akita",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Shiba Inu",
+          "aliases": [
+            "shiba"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Samoyed",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Alaskan Malamute",
+          "aliases": [
+            "malamute"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Chow Chow",
+          "aliases": [
+            "chow"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Shar Pei",
+          "aliases": [
+            "sharpei"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Basset Hound",
+          "aliases": [
+            "basset"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Bloodhound",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Afghan Hound",
+          "aliases": [
+            "afghan"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Saluki",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Irish Wolfhound",
+          "aliases": [
+            "wolfhound"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Scottish Deerhound",
+          "aliases": [
+            "deerhound"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "West Highland Terrier",
+          "aliases": [
+            "westie",
+            "west highland white terrier"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Scottish Terrier",
+          "aliases": [
+            "scottie",
+            "scotty"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Border Terrier",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Airedale",
+          "aliases": [
+            "airedale terrier"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Bull Terrier",
+          "aliases": [
+            "english bull terrier"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Bedlington Terrier",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cairn Terrier",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Boston Terrier",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Weimaraner",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Vizsla",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Pointer",
+          "aliases": [
+            "english pointer"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "German Shorthaired Pointer",
+          "aliases": [
+            "gsp"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Irish Setter",
+          "aliases": [
+            "red setter"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "English Setter",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Gordon Setter",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Labradoodle",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Cockapoo",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Cavapoo",
+          "aliases": [
+            "cavoodle"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Goldendoodle",
+          "aliases": [
+            "groodle"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Puggle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Maltipoo",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Schnoodle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lhasa Apso",
+          "aliases": [
+            "lhasa"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Pekingese",
+          "aliases": [
+            "peke",
+            "pekinese"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Papillon",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Havanese",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Japanese Chin",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Italian Greyhound",
+          "aliases": [
+            "iggy"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Lurcher",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Old English Sheepdog",
+          "aliases": [
+            "old english"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Shetland Sheepdog",
+          "aliases": [
+            "sheltie"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Australian Shepherd",
+          "aliases": [
+            "aussie"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Australian Cattle Dog",
+          "aliases": [
+            "blue heeler",
+            "heeler",
+            "queensland heeler"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Kelpie",
+          "aliases": [
+            "australian kelpie"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Belgian Malinois",
+          "aliases": [
+            "malinois"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Rhodesian Ridgeback",
+          "aliases": [
+            "ridgeback"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Mastiff",
+          "aliases": [
+            "english mastiff"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Bullmastiff",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Neapolitan Mastiff",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cane Corso",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dogue de Bordeaux",
+          "aliases": [
+            "french mastiff"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Leonberger",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Great Pyrenees",
+          "aliases": [
+            "pyrenean mountain dog"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Basenji",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pharaoh Hound",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Borzoi",
+          "aliases": [
+            "russian wolfhound"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Chinese Crested",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Xoloitzcuintli",
+          "aliases": [
+            "xolo",
+            "mexican hairless"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Portuguese Water Dog",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Spanish Water Dog",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Brittany",
+          "aliases": [
+            "brittany spaniel"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Clumber Spaniel",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bearded Collie",
+          "aliases": [
+            "beardie"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Briard",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Komondor",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Puli",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Keeshond",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Norwegian Elkhound",
+          "aliases": [
+            "elkhound"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Schipperke",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Affenpinscher",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Miniature Pinscher",
+          "aliases": [
+            "min pin"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Brussels Griffon",
+          "aliases": [
+            "griffon bruxellois"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Coton de Tulear",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tibetan Mastiff",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tibetan Terrier",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kerry Blue Terrier",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Wheaten Terrier",
+          "aliases": [
+            "soft coated wheaten terrier"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Irish Terrier",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Welsh Terrier",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lakeland Terrier",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Norfolk Terrier",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Norwich Terrier",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Skye Terrier",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dandie Dinmont",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Manchester Terrier",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Patterdale Terrier",
+          "aliases": [
+            "patterdale"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Fox Terrier",
+          "aliases": [
+            "wire fox terrier",
+            "smooth fox terrier"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Rat Terrier",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "American Staffordshire Terrier",
+          "aliases": [
+            "amstaff"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "American Bulldog",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "American Bully",
+          "aliases": [
+            "xl bully",
+            "bully xl"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Coonhound",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Foxhound",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Harrier",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Otterhound",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Catahoula",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chesapeake Bay Retriever",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Flat-Coated Retriever",
+          "aliases": [
+            "flatcoat"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Nova Scotia Duck Tolling Retriever",
+          "aliases": [
+            "toller"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Anatolian Shepherd",
+          "aliases": [
+            "kangal"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Pomsky",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pumi",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bolognese",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tibetan Spaniel",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Welsh Springer Spaniel",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Field Spaniel",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sussex Spaniel",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sealyham Terrier",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Jagdterrier",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Finnish Spitz",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Japanese Spitz",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Eurasier",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hovawart",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Jindo",
+          "aliases": [
+            "korean jindo"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Tosa",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sloughi",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Azawakh",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Plott Hound",
+          "aliases": [
+            "plott"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Treeing Walker Coonhound",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chug",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sprocker",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Jackapoo",
+          "aliases": [],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "target": "crowd",
+      "hint": "Making some noise",
+      "text": "Name a musical instrument",
+      "answers": [
+        {
+          "name": "Guitar",
+          "aliases": [
+            "acoustic guitar",
+            "electric guitar",
+            "gitar"
+          ],
+          "seed": 250
+        },
+        {
+          "name": "Piano",
+          "aliases": [
+            "pianoforte",
+            "grand piano",
+            "upright piano"
+          ],
+          "seed": 220
+        },
+        {
+          "name": "Drum",
+          "aliases": [
+            "drum kit",
+            "drumkit",
+            "drum set",
+            "drumset"
+          ],
+          "seed": 120
+        },
+        {
+          "name": "Violin",
+          "aliases": [
+            "fiddle"
+          ],
+          "seed": 100
+        },
+        {
+          "name": "Trumpet",
+          "aliases": [],
+          "seed": 50
+        },
+        {
+          "name": "Flute",
+          "aliases": [],
+          "seed": 40
+        },
+        {
+          "name": "Saxophone",
+          "aliases": [
+            "sax",
+            "saxaphone"
+          ],
+          "seed": 25
+        },
+        {
+          "name": "Clarinet",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Cello",
+          "aliases": [
+            "violoncello",
+            "chello"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Recorder",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Harp",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Trombone",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Tuba",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Bass Guitar",
+          "aliases": [
+            "bass",
+            "electric bass"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Double Bass",
+          "aliases": [
+            "upright bass",
+            "contrabass"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Viola",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Oboe",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Bassoon",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "French Horn",
+          "aliases": [
+            "horn"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Harmonica",
+          "aliases": [
+            "mouth organ",
+            "blues harp"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Ukulele",
+          "aliases": [
+            "uke",
+            "ukelele"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Banjo",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Keyboard",
+          "aliases": [
+            "electric keyboard"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Synthesizer",
+          "aliases": [
+            "synth",
+            "synthesiser"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Organ",
+          "aliases": [
+            "pipe organ",
+            "church organ"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Accordion",
+          "aliases": [
+            "squeezebox",
+            "accordian"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Tambourine",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Triangle",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Xylophone",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Glockenspiel",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Marimba",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Vibraphone",
+          "aliases": [
+            "vibes"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Bagpipes",
+          "aliases": [
+            "bagpipe"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Mandolin",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Sitar",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Bongo",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Conga",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Djembe",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cymbal",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Timpani",
+          "aliases": [
+            "kettle drum",
+            "kettledrum"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Snare Drum",
+          "aliases": [
+            "snare"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Kazoo",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Tin Whistle",
+          "aliases": [
+            "penny whistle"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Piccolo",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cornet",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Flugelhorn",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Euphonium",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sousaphone",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bugle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Harpsichord",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Celesta",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Theremin",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lute",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lyre",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Zither",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dulcimer",
+          "aliases": [
+            "hammered dulcimer"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Balalaika",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bouzouki",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Koto",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Shamisen",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Erhu",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Didgeridoo",
+          "aliases": [
+            "didjeridu"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Pan Pipes",
+          "aliases": [
+            "panpipe",
+            "pan flute",
+            "panflute"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Ocarina",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bodhran",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Castanets",
+          "aliases": [
+            "castanet"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Maraca",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Cowbell",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Steel Drum",
+          "aliases": [
+            "steel pan",
+            "steelpan"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Tabla",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Gong",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Melodica",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Concertina",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hurdy-Gurdy",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cajon",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Washboard",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Jaw Harp",
+          "aliases": [
+            "jew's harp",
+            "mouth harp",
+            "jews harp"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Handbell",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tubular Bells",
+          "aliases": [
+            "chimes"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Kalimba",
+          "aliases": [
+            "mbira",
+            "thumb piano"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Harmonium",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Shakuhachi",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Oud",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Steel Guitar",
+          "aliases": [
+            "pedal steel",
+            "lap steel"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Cor Anglais",
+          "aliases": [
+            "english horn"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Handpan",
+          "aliases": [
+            "hang drum",
+            "hang"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Rainstick",
+          "aliases": [
+            "rain stick"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Guiro",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Claves",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Wood Block",
+          "aliases": [
+            "woodblock"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Bass Drum",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Clavichord",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Contrabassoon",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tenor Horn",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mellophone",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sackbut",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Spinet",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Duduk",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bandoneon",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cittern",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Charango",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Electric Organ",
+          "aliases": [
+            "hammond organ",
+            "hammond"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Glass Harmonica",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Keytar",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Vuvuzela",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tabor",
+          "aliases": [],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "target": "choice",
+      "hint": "Sounds alike",
+      "text": "Name a word that rhymes with \"cat\"",
+      "answers": [
+        {
+          "name": "Hat",
+          "aliases": [],
+          "seed": 220
+        },
+        {
+          "name": "Bat",
+          "aliases": [],
+          "seed": 180
+        },
+        {
+          "name": "Mat",
+          "aliases": [],
+          "seed": 120
+        },
+        {
+          "name": "Rat",
+          "aliases": [],
+          "seed": 110
+        },
+        {
+          "name": "Fat",
+          "aliases": [],
+          "seed": 60
+        },
+        {
+          "name": "Sat",
+          "aliases": [],
+          "seed": 50
+        },
+        {
+          "name": "Pat",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "That",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Flat",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Chat",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Gnat",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Splat",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Brat",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Spat",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Vat",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Scat",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Slat",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Drat",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Prat",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Tat",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "At",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Sprat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Frat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Stat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Gat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Khat",
+          "aliases": [
+            "qat"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Matt",
+          "aliases": [
+            "matte"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Nat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Acrobat",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Diplomat",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Thermostat",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Aristocrat",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Democrat",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Bureaucrat",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Habitat",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Laundromat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Wombat",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Combat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Format",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Doormat",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Copycat",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Tomcat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bobcat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Wildcat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chitchat",
+          "aliases": [
+            "chit chat",
+            "chit-chat"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Top Hat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hard Hat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cravat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Caveat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ziggurat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Autocrat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Technocrat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Plutocrat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Photostat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rheostat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Concordat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Muskrat",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Dingbat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Automat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hazmat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Nonfat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Begat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tit for Tat",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pitapat",
+          "aliases": [
+            "pitter-pat"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Placemat",
+          "aliases": [
+            "place mat"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Ratatat",
+          "aliases": [
+            "rat-a-tat"
+          ],
+          "seed": 1
+        }
+      ]
+    }
+  ]
+}

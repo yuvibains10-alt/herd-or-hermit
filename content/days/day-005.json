@@ -1,0 +1,3277 @@
+{
+  "day": 5,
+  "prompts": [
+    {
+      "slot": 1,
+      "target": "crowd",
+      "hint": "In the woods",
+      "text": "Name a type of tree",
+      "answers": [
+        {
+          "name": "Oak",
+          "aliases": [
+            "oak tree",
+            "english oak"
+          ],
+          "seed": 300
+        },
+        {
+          "name": "Pine",
+          "aliases": [
+            "pine tree",
+            "scots pine"
+          ],
+          "seed": 80
+        },
+        {
+          "name": "Palm",
+          "aliases": [
+            "palm tree"
+          ],
+          "seed": 50
+        },
+        {
+          "name": "Willow",
+          "aliases": [
+            "weeping willow",
+            "willow tree"
+          ],
+          "seed": 40
+        },
+        {
+          "name": "Apple",
+          "aliases": [
+            "apple tree"
+          ],
+          "seed": 40
+        },
+        {
+          "name": "Maple",
+          "aliases": [
+            "maple tree",
+            "sugar maple"
+          ],
+          "seed": 40
+        },
+        {
+          "name": "Birch",
+          "aliases": [
+            "silver birch"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Christmas Tree",
+          "aliases": [
+            "xmas tree"
+          ],
+          "seed": 20
+        },
+        {
+          "name": "Ash",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Elm",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Beech",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Fir",
+          "aliases": [
+            "douglas fir",
+            "fir tree"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Spruce",
+          "aliases": [
+            "norway spruce"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Cedar",
+          "aliases": [
+            "cedar of lebanon"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Redwood",
+          "aliases": [
+            "sequoia",
+            "giant sequoia",
+            "coast redwood"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Sycamore",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Horse Chestnut",
+          "aliases": [
+            "conker tree",
+            "conker"
+          ],
+          "seed": 12
+        },
+        {
+          "name": "Sweet Chestnut",
+          "aliases": [
+            "chestnut"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Yew",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Holly",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Cherry",
+          "aliases": [
+            "cherry blossom",
+            "cherry tree"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Poplar",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Hawthorn",
+          "aliases": [
+            "may tree"
+          ],
+          "seed": 6
+        },
+        {
+          "name": "Rowan",
+          "aliases": [
+            "mountain ash"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Hazel",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Alder",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Larch",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Lime",
+          "aliases": [
+            "linden",
+            "basswood"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Plane",
+          "aliases": [
+            "london plane",
+            "plane tree"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Magnolia",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Eucalyptus",
+          "aliases": [
+            "gum tree",
+            "gum"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Baobab",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Banyan",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Cypress",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Juniper",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Monkey Puzzle",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Hemlock",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Aspen",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Cottonwood",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hickory",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Walnut",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Pecan",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dogwood",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Mahogany",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Teak",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Ebony",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rosewood",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Balsa",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Olive",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Orange",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Lemon",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Pear",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Plum",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Peach",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fig",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Mango",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Coconut",
+          "aliases": [
+            "coconut palm"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Date Palm",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Acacia",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Jacaranda",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Laburnum",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Elder",
+          "aliases": [
+            "elderberry"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Blackthorn",
+          "aliases": [
+            "sloe"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Hornbeam",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Whitebeam",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sweet Gum",
+          "aliases": [
+            "liquidambar",
+            "sweetgum"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Tulip Tree",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ginkgo",
+          "aliases": [
+            "gingko",
+            "maidenhair tree"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Dragon Tree",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Joshua Tree",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Kauri",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rubber Tree",
+          "aliases": [
+            "rubber plant"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Mulberry",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Almond",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sassafras",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Catalpa",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Locust",
+          "aliases": [
+            "black locust",
+            "honey locust"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Buckeye",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mangrove",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Leylandii",
+          "aliases": [
+            "leyland cypress"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Bay",
+          "aliases": [
+            "bay laurel",
+            "laurel"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Box",
+          "aliases": [
+            "boxwood"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Bonsai",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Cork Oak",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tree of Heaven",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Silver Fir",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Wellingtonia",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bristlecone Pine",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tupelo",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cinnamon",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cacao",
+          "aliases": [
+            "cocoa tree"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Tamarind",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Quince",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Wych Elm",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Field Maple",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Japanese Maple",
+          "aliases": [
+            "acer"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Holm Oak",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lombardy Poplar",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Persimmon",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Avocado",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Neem",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sandalwood",
+          "aliases": [],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "target": "crowd",
+      "hint": "On the road",
+      "text": "Name a car brand",
+      "answers": [
+        {
+          "name": "Ford",
+          "aliases": [],
+          "seed": 250
+        },
+        {
+          "name": "Toyota",
+          "aliases": [],
+          "seed": 150
+        },
+        {
+          "name": "BMW",
+          "aliases": [],
+          "seed": 120
+        },
+        {
+          "name": "Mercedes",
+          "aliases": [
+            "mercedes-benz",
+            "mercedes benz",
+            "merc",
+            "benz"
+          ],
+          "seed": 100
+        },
+        {
+          "name": "Volkswagen",
+          "aliases": [
+            "vw"
+          ],
+          "seed": 80
+        },
+        {
+          "name": "Audi",
+          "aliases": [],
+          "seed": 60
+        },
+        {
+          "name": "Honda",
+          "aliases": [],
+          "seed": 60
+        },
+        {
+          "name": "Ferrari",
+          "aliases": [],
+          "seed": 50
+        },
+        {
+          "name": "Tesla",
+          "aliases": [],
+          "seed": 50
+        },
+        {
+          "name": "Chevrolet",
+          "aliases": [
+            "chevy"
+          ],
+          "seed": 40
+        },
+        {
+          "name": "Nissan",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Porsche",
+          "aliases": [],
+          "seed": 25
+        },
+        {
+          "name": "Lamborghini",
+          "aliases": [
+            "lambo"
+          ],
+          "seed": 25
+        },
+        {
+          "name": "Vauxhall",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Jaguar",
+          "aliases": [
+            "jag"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Volvo",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Fiat",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Hyundai",
+          "aliases": [],
+          "seed": 12
+        },
+        {
+          "name": "Kia",
+          "aliases": [],
+          "seed": 12
+        },
+        {
+          "name": "Peugeot",
+          "aliases": [],
+          "seed": 12
+        },
+        {
+          "name": "Land Rover",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Range Rover",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Renault",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Mazda",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Rolls-Royce",
+          "aliases": [
+            "rolls"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Jeep",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Dodge",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Subaru",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Citroen",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Skoda",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Mini",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Bentley",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Aston Martin",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "McLaren",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Cadillac",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Lexus",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Seat",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Bugatti",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Mitsubishi",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Maserati",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Alfa Romeo",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Chrysler",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Suzuki",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Lotus",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Buick",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "GMC",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Lincoln",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Dacia",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "MG",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Infiniti",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Acura",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Opel",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "BYD",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Saab",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Rover",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Reliant",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Pontiac",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Cupra",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Polestar",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rivian",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lucid",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Smart",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Austin",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Morris",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Triumph",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hillman",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "TVR",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Morgan",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Caterham",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pagani",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Koenigsegg",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lancia",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Abarth",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Alpine",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Genesis",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Daewoo",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "SsangYong",
+          "aliases": [
+            "ssang yong"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Proton",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tata",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mahindra",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lada",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Trabant",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Datsun",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Oldsmobile",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Plymouth",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hummer",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ram",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mercury",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Saturn",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "DeLorean",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Isuzu",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Daihatsu",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Scion",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Geely",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "NIO",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fisker",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Maybach",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Talbot",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sunbeam",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Jensen",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chery",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Xpeng",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Noble",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bristol",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "De Tomaso",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Spyker",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "DS",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Vinfast",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Zeekr",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Leapmotor",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ineos",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Studebaker",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "AMC",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Packard",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Duesenberg",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hudson",
+          "aliases": [],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "target": "niche",
+      "hint": "In the garden",
+      "text": "Name a flower",
+      "answers": [
+        {
+          "name": "Rose",
+          "aliases": [],
+          "seed": 300
+        },
+        {
+          "name": "Tulip",
+          "aliases": [],
+          "seed": 120
+        },
+        {
+          "name": "Daisy",
+          "aliases": [],
+          "seed": 80
+        },
+        {
+          "name": "Sunflower",
+          "aliases": [],
+          "seed": 70
+        },
+        {
+          "name": "Lily",
+          "aliases": [],
+          "seed": 50
+        },
+        {
+          "name": "Daffodil",
+          "aliases": [
+            "narcissus"
+          ],
+          "seed": 50
+        },
+        {
+          "name": "Orchid",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Poppy",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Carnation",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Lavender",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Bluebell",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Dandelion",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Buttercup",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Hydrangea",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Peony",
+          "aliases": [
+            "paeony"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Chrysanthemum",
+          "aliases": [
+            "mum"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Marigold",
+          "aliases": [
+            "calendula"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Lilac",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Pansy",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Violet",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Iris",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Snowdrop",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Geranium",
+          "aliases": [
+            "pelargonium"
+          ],
+          "seed": 6
+        },
+        {
+          "name": "Petunia",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Forget-me-not",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Begonia",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Fuchsia",
+          "aliases": [
+            "fuschia"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Crocus",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Hyacinth",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Lotus",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Dahlia",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Jasmine",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Foxglove",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Gerbera",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Magnolia",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Honeysuckle",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Primrose",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Hibiscus",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Sweet Pea",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Cowslip",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Freesia",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Gardenia",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Zinnia",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cosmos",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Aster",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Snapdragon",
+          "aliases": [
+            "antirrhinum"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Lupin",
+          "aliases": [
+            "lupine"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Delphinium",
+          "aliases": [
+            "larkspur"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Hollyhock",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Camellia",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Azalea",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Rhododendron",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Wisteria",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Clematis",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Bougainvillea",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Poinsettia",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Anemone",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ranunculus",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Gladiolus",
+          "aliases": [
+            "gladioli"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Amaryllis",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Alstroemeria",
+          "aliases": [
+            "peruvian lily"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Calla Lily",
+          "aliases": [
+            "arum lily"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Lily of the Valley",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Cornflower",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bird of Paradise",
+          "aliases": [
+            "strelitzia"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Protea",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Edelweiss",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Heather",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Gorse",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Thistle",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Clover",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Morning Glory",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Nasturtium",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cyclamen",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lobelia",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Alyssum",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Busy Lizzie",
+          "aliases": [
+            "impatiens"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Sweet William",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Phlox",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Verbena",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Salvia",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Echinacea",
+          "aliases": [
+            "coneflower"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Black-eyed Susan",
+          "aliases": [
+            "rudbeckia"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Anthurium",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Frangipani",
+          "aliases": [
+            "plumeria"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Water Lily",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Passion Flower",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tuberose",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Scabious",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Stock",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Wallflower",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Love-in-a-mist",
+          "aliases": [
+            "nigella"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Agapanthus",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Allium",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Crocosmia",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dianthus",
+          "aliases": [
+            "pinks"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Columbine",
+          "aliases": [
+            "aquilegia"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Bleeding Heart",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hellebore",
+          "aliases": [
+            "christmas rose"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Celandine",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bluebonnet",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Gentian",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cherry Blossom",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tiger Lily",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Gypsophila",
+          "aliases": [
+            "baby's breath",
+            "babys breath"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Sea Holly",
+          "aliases": [
+            "eryngium"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Jonquil",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Buddleia",
+          "aliases": [
+            "buddleja",
+            "butterfly bush"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Campanula",
+          "aliases": [
+            "bellflower"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Evening Primrose",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Yarrow",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Primula",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Aubretia",
+          "aliases": [
+            "aubrieta"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Osteospermum",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Gazania",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Statice",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Honesty",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Speedwell",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Daylily",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Oxeye Daisy",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Red Campion",
+          "aliases": [
+            "campion"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Cuckoo Flower",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Harebell",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ragwort",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Snowflake",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bergenia",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Penstemon",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Geum",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kniphofia",
+          "aliases": [
+            "red hot poker"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Canna",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Marguerite",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hebe",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fritillary",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Grape Hyacinth",
+          "aliases": [
+            "muscari"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Scilla",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chicory Flower",
+          "aliases": [
+            "chicory"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Camomile",
+          "aliases": [
+            "chamomile"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Cineraria",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kalanchoe",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lisianthus",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Waratah",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Wattle",
+          "aliases": [
+            "mimosa"
+          ],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "target": "niche",
+      "hint": "At the bakery",
+      "text": "Name a type of bread",
+      "answers": [
+        {
+          "name": "Baguette",
+          "aliases": [
+            "french stick",
+            "french bread"
+          ],
+          "seed": 80
+        },
+        {
+          "name": "White Bread",
+          "aliases": [
+            "white",
+            "sliced white",
+            "white loaf"
+          ],
+          "seed": 60
+        },
+        {
+          "name": "Sourdough",
+          "aliases": [],
+          "seed": 60
+        },
+        {
+          "name": "Brown Bread",
+          "aliases": [
+            "brown"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Wholemeal",
+          "aliases": [
+            "whole wheat",
+            "wholewheat",
+            "wholemeal bread",
+            "whole wheat bread"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Ciabatta",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Bagel",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Naan",
+          "aliases": [
+            "nan",
+            "naan bread"
+          ],
+          "seed": 25
+        },
+        {
+          "name": "Pitta",
+          "aliases": [
+            "pita",
+            "pitta bread",
+            "pita bread"
+          ],
+          "seed": 25
+        },
+        {
+          "name": "Rye",
+          "aliases": [
+            "rye bread"
+          ],
+          "seed": 20
+        },
+        {
+          "name": "Focaccia",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Croissant",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Brioche",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Tortilla",
+          "aliases": [
+            "wrap"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Crumpet",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Garlic Bread",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Bread Roll",
+          "aliases": [
+            "roll"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "English Muffin",
+          "aliases": [
+            "muffin"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Banana Bread",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Soda Bread",
+          "aliases": [
+            "irish soda bread"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Bap",
+          "aliases": [
+            "cob",
+            "barm",
+            "barm cake",
+            "batch",
+            "breadcake"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Burger Bun",
+          "aliases": [
+            "bun",
+            "hamburger bun"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Pumpernickel",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Granary",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Multigrain",
+          "aliases": [
+            "seeded",
+            "seeded bread"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Cornbread",
+          "aliases": [
+            "corn bread"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Challah",
+          "aliases": [
+            "cholla",
+            "hallah",
+            "chollah"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Chapati",
+          "aliases": [
+            "chapatti"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Roti",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Pretzel",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Paratha",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Teacake",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Hot Cross Bun",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Panettone",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Bloomer",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Flatbread",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Puri",
+          "aliases": [
+            "poori"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Fruit Loaf",
+          "aliases": [
+            "fruit bread"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Malt Loaf",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Bara Brith",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Barmbrack",
+          "aliases": [
+            "brack"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Stollen",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Pandoro",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Matzo",
+          "aliases": [
+            "matzah",
+            "matza",
+            "matzoh"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Lavash",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Injera",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Arepa",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pão de Queijo",
+          "aliases": [
+            "cheese bread"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Grissini",
+          "aliases": [
+            "breadstick"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Potato Bread",
+          "aliases": [
+            "potato farl",
+            "farl"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Milk Bread",
+          "aliases": [
+            "hokkaido milk bread",
+            "shokupan"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Bao",
+          "aliases": [
+            "baozi",
+            "steamed bun"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Mantou",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pain de Mie",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fougasse",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tin Loaf",
+          "aliases": [
+            "tin"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Cottage Loaf",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Farmhouse",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Spelt",
+          "aliases": [
+            "spelt bread"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Damper",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bannock",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Oatcake",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lardy Cake",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chelsea Bun",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kaiser Roll",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hoagie",
+          "aliases": [
+            "sub roll"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Hot Dog Bun",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Borodinsky",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Simit",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Khachapuri",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tiger Bread",
+          "aliases": [
+            "dutch crunch",
+            "giraffe bread"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Monkey Bread",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ezekiel Bread",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Biscuit",
+          "aliases": [
+            "southern biscuit"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Johnnycake",
+          "aliases": [
+            "johnny cake"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Beer Bread",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Babka",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bialy",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Piadina",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kulcha",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Stottie",
+          "aliases": [
+            "stottie cake",
+            "stotty"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Sandwich Loaf",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Split Tin",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Black Bread",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Zopf",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kulich",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Anadama",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sangak",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Barbari",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pide",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Toast",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Crispbread",
+          "aliases": [
+            "knackebrod"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Rusk",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Zwieback",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Melba Toast",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lagana",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pain Complet",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pain de Campagne",
+          "aliases": [
+            "campagne"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Vienna Bread",
+          "aliases": [
+            "vienna loaf"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Ficelle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Batard",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bolillo",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Concha",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pan de Sal",
+          "aliases": [
+            "pandesal"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Michetta",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pane Carasau",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pugliese",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Altamura",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pumpkin Bread",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Zucchini Bread",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bammy",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lepinja",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kalach",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sally Lunn",
+          "aliases": [],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "target": "choice",
+      "hint": "Sweet treats",
+      "text": "Name a chocolate bar",
+      "answers": [
+        {
+          "name": "Snickers",
+          "aliases": [
+            "marathon"
+          ],
+          "seed": 150
+        },
+        {
+          "name": "Kit Kat",
+          "aliases": [
+            "kitkat"
+          ],
+          "seed": 130
+        },
+        {
+          "name": "Mars",
+          "aliases": [
+            "mars bar"
+          ],
+          "seed": 120
+        },
+        {
+          "name": "Dairy Milk",
+          "aliases": [
+            "cadbury dairy milk",
+            "cadbury",
+            "cadburys"
+          ],
+          "seed": 120
+        },
+        {
+          "name": "Twix",
+          "aliases": [],
+          "seed": 100
+        },
+        {
+          "name": "Hershey's",
+          "aliases": [
+            "hershey bar",
+            "hershey",
+            "hershey's milk chocolate"
+          ],
+          "seed": 60
+        },
+        {
+          "name": "Galaxy",
+          "aliases": [
+            "dove"
+          ],
+          "seed": 50
+        },
+        {
+          "name": "Milky Way",
+          "aliases": [],
+          "seed": 40
+        },
+        {
+          "name": "Toblerone",
+          "aliases": [],
+          "seed": 40
+        },
+        {
+          "name": "Crunchie",
+          "aliases": [],
+          "seed": 25
+        },
+        {
+          "name": "Aero",
+          "aliases": [],
+          "seed": 25
+        },
+        {
+          "name": "Bounty",
+          "aliases": [],
+          "seed": 25
+        },
+        {
+          "name": "Wispa",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Flake",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Reese's",
+          "aliases": [
+            "reese's peanut butter cup",
+            "reese's cup"
+          ],
+          "seed": 20
+        },
+        {
+          "name": "Double Decker",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Yorkie",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Twirl",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Milkybar",
+          "aliases": [
+            "milky bar"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Kinder Bueno",
+          "aliases": [
+            "bueno"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Boost",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Picnic",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Lion",
+          "aliases": [
+            "lion bar"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Curly Wurly",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Butterfinger",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "3 Musketeers",
+          "aliases": [
+            "three musketeers"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Terry's Chocolate Orange",
+          "aliases": [
+            "chocolate orange"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Turkish Delight",
+          "aliases": [
+            "fry's turkish delight"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Freddo",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Lindt",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Milka",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Crunch",
+          "aliases": [
+            "nestle crunch",
+            "crunch bar"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Almond Joy",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Time Out",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Fudge",
+          "aliases": [
+            "cadbury fudge"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Caramac",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Baby Ruth",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Kinder Chocolate",
+          "aliases": [
+            "kinder bar",
+            "kinder"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Ritter Sport",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Bournville",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Maltesers",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Toffee Crisp",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Mounds",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Fruit & Nut",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Topic",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Fry's Chocolate Cream",
+          "aliases": [
+            "chocolate cream"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Starbar",
+          "aliases": [
+            "star bar"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Penguin",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Tunnock's Caramel Wafer",
+          "aliases": [
+            "caramel wafer"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Heath",
+          "aliases": [
+            "heath bar"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "100 Grand",
+          "aliases": [
+            "hundred grand"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Green & Black's",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Tony's Chocolonely",
+          "aliases": [
+            "tony's"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Caramel",
+          "aliases": [
+            "cadbury caramel"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Whole Nut",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Rolo",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Wonka Bar",
+          "aliases": [
+            "wonka"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Drifter",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Club",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Payday",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Mr. Goodbar",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Whatchamacallit",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Ripple",
+          "aliases": [
+            "galaxy ripple"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Daim",
+          "aliases": [
+            "dime"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Chomp",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Cookies 'n' Creme",
+          "aliases": [
+            "hershey's cookies n creme"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Breakaway",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Blue Riband",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Moro",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Wunderbar",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fuse",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Krackel",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Skor",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Zero",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Oh Henry!",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Clark Bar",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Charleston Chew",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Take 5",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Duplo",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hanuta",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rocky",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Taz",
+          "aliases": [
+            "taz bar"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Cherry Ripe",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Violet Crumble",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Marble",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Old Jamaica",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Munchies",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kinder Happy Hippo",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Nuts About Caramel",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Animal Bar",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Crispello",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mint Crisp",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Divine",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ragusa",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cote d'Or",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Symphony",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Special Dark",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Big Hunk",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Abba-Zaba",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mallo Cup",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sky Bar",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Idaho Spud",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Valomilk",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mr Big",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Moser Roth",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Plamil",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dairy Milk Buttons",
+          "aliases": [
+            "buttons",
+            "cadbury buttons"
+          ],
+          "seed": 2
+        }
+      ]
+    }
+  ]
+}

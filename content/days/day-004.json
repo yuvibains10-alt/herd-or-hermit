@@ -1,0 +1,2758 @@
+{
+  "day": 4,
+  "prompts": [
+    {
+      "slot": 1,
+      "target": "niche",
+      "hint": "Around the world",
+      "text": "Name a country in Africa",
+      "answers": [
+        {
+          "name": "Egypt",
+          "aliases": [],
+          "seed": 100
+        },
+        {
+          "name": "South Africa",
+          "aliases": [],
+          "seed": 90
+        },
+        {
+          "name": "Nigeria",
+          "aliases": [],
+          "seed": 60
+        },
+        {
+          "name": "Kenya",
+          "aliases": [],
+          "seed": 60
+        },
+        {
+          "name": "Morocco",
+          "aliases": [],
+          "seed": 40
+        },
+        {
+          "name": "Ghana",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Ethiopia",
+          "aliases": [],
+          "seed": 25
+        },
+        {
+          "name": "Zimbabwe",
+          "aliases": [],
+          "seed": 20
+        },
+        {
+          "name": "Uganda",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Tanzania",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Algeria",
+          "aliases": [],
+          "seed": 12
+        },
+        {
+          "name": "Libya",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Tunisia",
+          "aliases": [],
+          "seed": 12
+        },
+        {
+          "name": "Sudan",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "South Sudan",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Somalia",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Senegal",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Cameroon",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Ivory Coast",
+          "aliases": [
+            "cote d'ivoire",
+            "côte d'ivoire",
+            "cote divoire"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Madagascar",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Namibia",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Botswana",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Zambia",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Malawi",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Mozambique",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Angola",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Rwanda",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Burundi",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Democratic Republic of the Congo",
+          "aliases": [
+            "drc",
+            "dr congo",
+            "congo-kinshasa",
+            "zaire",
+            "democratic republic of congo"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Republic of the Congo",
+          "aliases": [
+            "congo",
+            "congo-brazzaville",
+            "congo republic",
+            "republic of congo"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Gabon",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Equatorial Guinea",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Guinea",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Guinea-Bissau",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sierra Leone",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Liberia",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Mali",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Mauritania",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Niger",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Chad",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Burkina Faso",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Benin",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Togo",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Gambia",
+          "aliases": [
+            "the gambia"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Cape Verde",
+          "aliases": [
+            "cabo verde"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Eritrea",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Djibouti",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Central African Republic",
+          "aliases": [
+            "car"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Lesotho",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Eswatini",
+          "aliases": [
+            "swaziland"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Comoros",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mauritius",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Seychelles",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Sao Tome and Principe",
+          "aliases": [
+            "sao tome",
+            "são tomé"
+          ],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "target": "niche",
+      "hint": "Deli counter",
+      "text": "Name a type of cheese",
+      "answers": [
+        {
+          "name": "Cheddar",
+          "aliases": [
+            "chedder"
+          ],
+          "seed": 250
+        },
+        {
+          "name": "Brie",
+          "aliases": [],
+          "seed": 80
+        },
+        {
+          "name": "Mozzarella",
+          "aliases": [
+            "mozarella",
+            "mozzarela"
+          ],
+          "seed": 70
+        },
+        {
+          "name": "Parmesan",
+          "aliases": [
+            "parmigiano",
+            "parmigiano reggiano",
+            "parmesan reggiano"
+          ],
+          "seed": 50
+        },
+        {
+          "name": "Stilton",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Camembert",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Feta",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Gouda",
+          "aliases": [],
+          "seed": 25
+        },
+        {
+          "name": "Edam",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Swiss",
+          "aliases": [
+            "swiss cheese"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Emmental",
+          "aliases": [
+            "emmentaler",
+            "emmenthal",
+            "emmenthaler"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Gruyere",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Wensleydale",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Red Leicester",
+          "aliases": [
+            "leicester"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Double Gloucester",
+          "aliases": [
+            "gloucester"
+          ],
+          "seed": 6
+        },
+        {
+          "name": "Cheshire",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Lancashire",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Caerphilly",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Halloumi",
+          "aliases": [
+            "haloumi",
+            "hellim",
+            "halloumi cheese"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Ricotta",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Mascarpone",
+          "aliases": [
+            "marscapone"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Cottage Cheese",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Cream Cheese",
+          "aliases": [
+            "philadelphia",
+            "philly"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Goat's Cheese",
+          "aliases": [
+            "goat cheese",
+            "chevre",
+            "chèvre"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Roquefort",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Gorgonzola",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Blue Cheese",
+          "aliases": [
+            "blue"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Danish Blue",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Manchego",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Monterey Jack",
+          "aliases": [
+            "jack",
+            "monterey"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Pepper Jack",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Colby",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Colby Jack",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "American Cheese",
+          "aliases": [
+            "american",
+            "kraft singles",
+            "processed cheese",
+            "cheese slices"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Provolone",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Pecorino",
+          "aliases": [
+            "pecorino romano"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Grana Padano",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Burrata",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Paneer",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Jarlsberg",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Havarti",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Muenster",
+          "aliases": [
+            "munster"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Limburger",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Port Salut",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Reblochon",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Comte",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Raclette",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Taleggio",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fontina",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Asiago",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Boursin",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Babybel",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Dairylea",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Laughing Cow",
+          "aliases": [
+            "la vache qui rit"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Cornish Yarg",
+          "aliases": [
+            "yarg"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Shropshire Blue",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Stinking Bishop",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dolcelatte",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Leerdammer",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Maasdam",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Brunost",
+          "aliases": [
+            "gjetost",
+            "brown cheese"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Queso Fresco",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cotija",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Oaxaca",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Labneh",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Quark",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fromage Frais",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Scamorza",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Caciocavallo",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Epoisses",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Saint Agur",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tomme",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Beaufort",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mimolette",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Vacherin",
+          "aliases": [
+            "mont d'or",
+            "vacherin mont d'or"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Morbier",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Neufchatel",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Brillat-Savarin",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cabrales",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Applewood",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Derby",
+          "aliases": [
+            "sage derby"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Blue Vinney",
+          "aliases": [
+            "dorset blue vinney"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Tilsit",
+          "aliases": [
+            "tilsiter"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Appenzeller",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cambozola",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Velveeta",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "String Cheese",
+          "aliases": [
+            "cheese strings",
+            "cheestrings"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Cheese Curds",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pont-l'Eveque",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bleu d'Auvergne",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Valencay",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Crottin",
+          "aliases": [
+            "crottin de chavignol"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Manouri",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kefalotyri",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Graviera",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mizithra",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Idiazabal",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mahon",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tetilla",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Torta del Casar",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sbrinz",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tete de Moine",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Butterkase",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Lanark Blue",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Caboc",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Swaledale",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dunlop",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Red Windsor",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cashel Blue",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Gubbeen",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Single Gloucester",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bel Paese",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Stracchino",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Robiola",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ossau-Iraty",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kashkaval",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sulguni",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Chhena",
+          "aliases": [],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "target": "crowd",
+      "hint": "Takeaway night",
+      "text": "Name a pizza topping",
+      "answers": [
+        {
+          "name": "Pepperoni",
+          "aliases": [
+            "peperoni"
+          ],
+          "seed": 300
+        },
+        {
+          "name": "Mushroom",
+          "aliases": [],
+          "seed": 120
+        },
+        {
+          "name": "Cheese",
+          "aliases": [
+            "mozzarella",
+            "extra cheese"
+          ],
+          "seed": 80
+        },
+        {
+          "name": "Ham",
+          "aliases": [],
+          "seed": 80
+        },
+        {
+          "name": "Pineapple",
+          "aliases": [],
+          "seed": 80
+        },
+        {
+          "name": "Onion",
+          "aliases": [
+            "red onion"
+          ],
+          "seed": 40
+        },
+        {
+          "name": "Sausage",
+          "aliases": [
+            "italian sausage"
+          ],
+          "seed": 40
+        },
+        {
+          "name": "Olive",
+          "aliases": [
+            "black olive",
+            "green olive"
+          ],
+          "seed": 40
+        },
+        {
+          "name": "Pepper",
+          "aliases": [
+            "bell pepper",
+            "green pepper",
+            "capsicum",
+            "red pepper"
+          ],
+          "seed": 40
+        },
+        {
+          "name": "Chicken",
+          "aliases": [
+            "bbq chicken",
+            "barbecue chicken"
+          ],
+          "seed": 25
+        },
+        {
+          "name": "Bacon",
+          "aliases": [],
+          "seed": 25
+        },
+        {
+          "name": "Tomato",
+          "aliases": [
+            "cherry tomato"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Anchovy",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Jalapeno",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Spinach",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Sweetcorn",
+          "aliases": [
+            "corn"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Beef",
+          "aliases": [
+            "ground beef",
+            "mince",
+            "minced beef"
+          ],
+          "seed": 10
+        },
+        {
+          "name": "Salami",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Chorizo",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Meatball",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Basil",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Garlic",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Chilli",
+          "aliases": [
+            "chili",
+            "chilli flakes",
+            "red pepper flakes",
+            "hot pepper",
+            "chili flakes"
+          ],
+          "seed": 6
+        },
+        {
+          "name": "Prawn",
+          "aliases": [
+            "shrimp"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Tuna",
+          "aliases": [],
+          "seed": 5
+        },
+        {
+          "name": "Egg",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Artichoke",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Rocket",
+          "aliases": [
+            "arugula"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Feta",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Goat's Cheese",
+          "aliases": [
+            "goat cheese"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Parmesan",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Ricotta",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Gorgonzola",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Prosciutto",
+          "aliases": [
+            "parma ham"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Pancetta",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Nduja",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Pulled Pork",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kebab",
+          "aliases": [
+            "doner",
+            "donner"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Hot Dog",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Barbecue Sauce",
+          "aliases": [
+            "bbq sauce"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Sun-dried Tomato",
+          "aliases": [
+            "sundried tomato"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Aubergine",
+          "aliases": [
+            "eggplant"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Courgette",
+          "aliases": [
+            "zucchini"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Broccoli",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pesto",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Oregano",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Truffle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Potato",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Caper",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pine Nut",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fig",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pear",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hot Honey",
+          "aliases": [
+            "honey"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Clam",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mussel",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Smoked Salmon",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Calamari",
+          "aliases": [
+            "squid"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Banana",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Avocado",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tofu",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Banana Pepper",
+          "aliases": [
+            "pepperoncini"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Burrata",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Halloumi",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Paneer",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Steak",
+          "aliases": [
+            "philly steak"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Lamb",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cheddar",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Caramelised Onion",
+          "aliases": [
+            "caramelized onion"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Roasted Vegetables",
+          "aliases": [
+            "roast veg",
+            "roasted veg"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Pickle",
+          "aliases": [],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "target": "crowd",
+      "hint": "Saving the day",
+      "text": "Name a superhero",
+      "answers": [
+        {
+          "name": "Superman",
+          "aliases": [],
+          "seed": 250
+        },
+        {
+          "name": "Batman",
+          "aliases": [],
+          "seed": 220
+        },
+        {
+          "name": "Spider-Man",
+          "aliases": [
+            "spiderman"
+          ],
+          "seed": 200
+        },
+        {
+          "name": "Iron Man",
+          "aliases": [
+            "ironman"
+          ],
+          "seed": 60
+        },
+        {
+          "name": "Wonder Woman",
+          "aliases": [],
+          "seed": 50
+        },
+        {
+          "name": "Captain America",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Hulk",
+          "aliases": [
+            "the hulk",
+            "incredible hulk",
+            "the incredible hulk"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Thor",
+          "aliases": [],
+          "seed": 25
+        },
+        {
+          "name": "Wolverine",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "The Flash",
+          "aliases": [
+            "flash"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Black Panther",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Deadpool",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Black Widow",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Aquaman",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Green Lantern",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Robin",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Captain Marvel",
+          "aliases": [
+            "carol danvers"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Doctor Strange",
+          "aliases": [
+            "dr strange",
+            "dr. strange"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Ant-Man",
+          "aliases": [
+            "antman"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Hawkeye",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Supergirl",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Daredevil",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Mr Incredible",
+          "aliases": [
+            "mister incredible"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Shazam",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Scarlet Witch",
+          "aliases": [
+            "wanda"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Storm",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Hellboy",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Vision",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Falcon",
+          "aliases": [
+            "the falcon"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Winter Soldier",
+          "aliases": [
+            "bucky"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Star-Lord",
+          "aliases": [
+            "starlord"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Groot",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Rocket",
+          "aliases": [
+            "rocket raccoon"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Gamora",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Drax",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cyclops",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Jean Grey",
+          "aliases": [
+            "phoenix"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Professor X",
+          "aliases": [
+            "charles xavier",
+            "professor xavier"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Beast",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rogue",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Gambit",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Nightcrawler",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Colossus",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Iceman",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mr Fantastic",
+          "aliases": [
+            "mister fantastic",
+            "reed richards"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Invisible Woman",
+          "aliases": [
+            "sue storm"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Human Torch",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "The Thing",
+          "aliases": [
+            "thing"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Silver Surfer",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Punisher",
+          "aliases": [
+            "the punisher"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Luke Cage",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Iron Fist",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Jessica Jones",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Moon Knight",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ms Marvel",
+          "aliases": [
+            "kamala khan"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "She-Hulk",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Blade",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Ghost Rider",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Batgirl",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Nightwing",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Catwoman",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Martian Manhunter",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Green Arrow",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Cyborg",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hawkman",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hawkgirl",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Zatanna",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Black Canary",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Blue Beetle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Booster Gold",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Plastic Man",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Firestorm",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Starfire",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Raven",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Beast Boy",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Static Shock",
+          "aliases": [
+            "static"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Swamp Thing",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Constantine",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Spawn",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "The Tick",
+          "aliases": [
+            "tick"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Invincible",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Omni-Man",
+          "aliases": [
+            "omniman"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Captain Britain",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Doctor Manhattan",
+          "aliases": [
+            "dr manhattan"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Rorschach",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Elastigirl",
+          "aliases": [
+            "mrs incredible"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Frozone",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Kick-Ass",
+          "aliases": [
+            "kickass"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Hancock",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bananaman",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Captain Underpants",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Danger Mouse",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "SuperTed",
+          "aliases": [
+            "super ted"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Power Rangers",
+          "aliases": [
+            "power ranger"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles",
+          "aliases": [
+            "ninja turtles",
+            "tmnt",
+            "ninja turtle"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Miles Morales",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Spider-Gwen",
+          "aliases": [
+            "ghost-spider",
+            "gwen stacy"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Venom",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Namor",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Shang-Chi",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Squirrel Girl",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Captain Planet",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Underdog",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mighty Mouse",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Batwoman",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cable",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Quicksilver",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "War Machine",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "The Wasp",
+          "aliases": [
+            "wasp"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Black Adam",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Judge Dredd",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Captain Scarlet",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Inspector Gadget",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sailor Moon",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Astro Boy",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "One-Punch Man",
+          "aliases": [
+            "saitama"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Nick Fury",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Superboy",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Psylocke",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Jubilee",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mera",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ironheart",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Black Bolt",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Nova",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Darkwing Duck",
+          "aliases": [],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "target": "choice",
+      "hint": "Creepy crawlies",
+      "text": "Name an insect",
+      "answers": [
+        {
+          "name": "Bee",
+          "aliases": [
+            "honeybee",
+            "honey bee"
+          ],
+          "seed": 180
+        },
+        {
+          "name": "Ant",
+          "aliases": [],
+          "seed": 160
+        },
+        {
+          "name": "Butterfly",
+          "aliases": [],
+          "seed": 120
+        },
+        {
+          "name": "Fly",
+          "aliases": [
+            "housefly",
+            "house fly"
+          ],
+          "seed": 80
+        },
+        {
+          "name": "Ladybird",
+          "aliases": [
+            "ladybug",
+            "lady bird"
+          ],
+          "seed": 70
+        },
+        {
+          "name": "Wasp",
+          "aliases": [],
+          "seed": 50
+        },
+        {
+          "name": "Beetle",
+          "aliases": [],
+          "seed": 40
+        },
+        {
+          "name": "Mosquito",
+          "aliases": [
+            "mozzie",
+            "skeeter"
+          ],
+          "seed": 40
+        },
+        {
+          "name": "Grasshopper",
+          "aliases": [],
+          "seed": 30
+        },
+        {
+          "name": "Cockroach",
+          "aliases": [
+            "roach"
+          ],
+          "seed": 30
+        },
+        {
+          "name": "Dragonfly",
+          "aliases": [
+            "dragon fly"
+          ],
+          "seed": 25
+        },
+        {
+          "name": "Moth",
+          "aliases": [],
+          "seed": 25
+        },
+        {
+          "name": "Cricket",
+          "aliases": [],
+          "seed": 15
+        },
+        {
+          "name": "Bumblebee",
+          "aliases": [
+            "bumble bee"
+          ],
+          "seed": 15
+        },
+        {
+          "name": "Caterpillar",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Flea",
+          "aliases": [],
+          "seed": 10
+        },
+        {
+          "name": "Praying Mantis",
+          "aliases": [
+            "mantis"
+          ],
+          "seed": 12
+        },
+        {
+          "name": "Termite",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Stick Insect",
+          "aliases": [
+            "walking stick",
+            "stick bug"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Locust",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Earwig",
+          "aliases": [],
+          "seed": 6
+        },
+        {
+          "name": "Louse",
+          "aliases": [
+            "lice",
+            "head louse",
+            "nit"
+          ],
+          "seed": 6
+        },
+        {
+          "name": "Firefly",
+          "aliases": [
+            "lightning bug"
+          ],
+          "seed": 8
+        },
+        {
+          "name": "Hornet",
+          "aliases": [],
+          "seed": 8
+        },
+        {
+          "name": "Aphid",
+          "aliases": [
+            "greenfly",
+            "blackfly"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Dung Beetle",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Stag Beetle",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Weevil",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Silverfish",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Cicada",
+          "aliases": [],
+          "seed": 4
+        },
+        {
+          "name": "Gnat",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Midge",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Horsefly",
+          "aliases": [
+            "horse fly",
+            "cleg"
+          ],
+          "seed": 3
+        },
+        {
+          "name": "Bluebottle",
+          "aliases": [],
+          "seed": 3
+        },
+        {
+          "name": "Fruit Fly",
+          "aliases": [
+            "drosophila"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Mayfly",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Damselfly",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Lacewing",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hoverfly",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Crane Fly",
+          "aliases": [
+            "daddy long legs",
+            "daddy longlegs",
+            "daddy-long-legs"
+          ],
+          "seed": 5
+        },
+        {
+          "name": "Tsetse Fly",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Sandfly",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Botfly",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bed Bug",
+          "aliases": [
+            "bedbug"
+          ],
+          "seed": 4
+        },
+        {
+          "name": "Stink Bug",
+          "aliases": [
+            "shield bug"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Water Boatman",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Pond Skater",
+          "aliases": [
+            "water strider"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Leafhopper",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Froghopper",
+          "aliases": [
+            "spittlebug"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Scale Insect",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mealybug",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Whitefly",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Thrips",
+          "aliases": [
+            "thunderfly"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Click Beetle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Rhinoceros Beetle",
+          "aliases": [
+            "rhino beetle"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Hercules Beetle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Goliath Beetle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Scarab",
+          "aliases": [
+            "scarab beetle"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Cockchafer",
+          "aliases": [
+            "maybug",
+            "may bug"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "June Bug",
+          "aliases": [
+            "june beetle"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Colorado Beetle",
+          "aliases": [
+            "colorado potato beetle"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Longhorn Beetle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bombardier Beetle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Glow-worm",
+          "aliases": [
+            "glowworm"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Atlas Moth",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Hawk Moth",
+          "aliases": [
+            "hawkmoth"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Silkworm",
+          "aliases": [
+            "silk moth"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Monarch Butterfly",
+          "aliases": [
+            "monarch"
+          ],
+          "seed": 2
+        },
+        {
+          "name": "Red Admiral",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Painted Lady",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cabbage White",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Peacock Butterfly",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Swallowtail",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Leafcutter Ant",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fire Ant",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Army Ant",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Bullet Ant",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Carpenter Ant",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Yellowjacket",
+          "aliases": [
+            "yellow jacket"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Sawfly",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ichneumon",
+          "aliases": [
+            "ichneumon wasp"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Katydid",
+          "aliases": [
+            "bush cricket"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Mole Cricket",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Weta",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Leaf Insect",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Caddisfly",
+          "aliases": [
+            "caddis fly"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Stonefly",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Antlion",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Assassin Bug",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Diving Beetle",
+          "aliases": [
+            "water beetle"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Maggot",
+          "aliases": [],
+          "seed": 2
+        },
+        {
+          "name": "Mealworm",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Woodworm",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Deathwatch Beetle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Carpet Beetle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Ground Beetle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tiger Beetle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Blowfly",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Dobsonfly",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Scorpionfly",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Velvet Ant",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Carpenter Bee",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Mason Bee",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Tarantula Hawk",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Cuckoo Wasp",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Gall Wasp",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Fig Wasp",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Boll Weevil",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Japanese Beetle",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Emerald Ash Borer",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Morpho Butterfly",
+          "aliases": [
+            "morpho"
+          ],
+          "seed": 1
+        },
+        {
+          "name": "Luna Moth",
+          "aliases": [],
+          "seed": 1
+        },
+        {
+          "name": "Clothes Moth",
+          "aliases": [],
+          "seed": 1
+        }
+      ]
+    }
+  ]
+}
