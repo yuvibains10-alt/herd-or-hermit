@@ -43,7 +43,6 @@ npm run check         # type check
 
 ## Deploying (Cloudflare free plan)
 
-1. `npx wrangler login`
-2. `npx wrangler d1 create herd-or-hermit` and paste the `database_id` into `wrangler.jsonc`.
-3. Set `LAUNCH_DATE` in `wrangler.jsonc` to the date of puzzle #1.
-4. `npm run deploy`
+Every push to `main` deploys automatically through GitHub Actions (`.github/workflows/deploy.yml`). On the first run it creates the D1 database. It needs one repository secret, `CLOUDFLARE_API_TOKEN`: a token made from the "Edit Cloudflare Workers" template, with **Account > D1 > Edit** added. The account id is in `wrangler.jsonc`.
+
+`LAUNCH_DATE` in `wrangler.jsonc` is the date of puzzle #1.
