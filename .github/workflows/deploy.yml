@@ -1,7 +1,7 @@
 name: Deploy
 
 # Deploys the game to Cloudflare on every push to main (or by hand from the Actions tab).
-# Needs two repository secrets: CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID.
+# Needs one repository secret: CLOUDFLARE_API_TOKEN. The account id is in wrangler.jsonc.
 on:
   push:
     branches: [main]
@@ -14,7 +14,6 @@ jobs:
     runs-on: ubuntu-latest
     env:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       WRANGLER_SEND_METRICS: 'false'
     steps:
       - uses: actions/checkout@v4

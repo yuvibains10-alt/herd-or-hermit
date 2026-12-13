@@ -1,6 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "herd-or-hermit",
+  "account_id": "8f1d58d3dee7b03ee49b5e837d952fb5",
   "main": "src/worker/index.ts",
   "compatibility_date": "2026-12-01",
   "assets": {

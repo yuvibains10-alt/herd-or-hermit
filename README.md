@@ -43,9 +43,6 @@ npm run check         # type check
 
 ## Deploying (Cloudflare free plan)
 
-Every push to `main` deploys automatically through GitHub Actions (`.github/workflows/deploy.yml`). On the first run it creates the D1 database. It needs two repository secrets:
-
-- `CLOUDFLARE_ACCOUNT_ID`: shown on the Cloudflare dashboard's Workers & Pages overview.
-- `CLOUDFLARE_API_TOKEN`: a token made from the "Edit Cloudflare Workers" template, with **Account > D1 > Edit** added.
+Every push to `main` deploys automatically through GitHub Actions (`.github/workflows/deploy.yml`). On the first run it creates the D1 database. It needs one repository secret, `CLOUDFLARE_API_TOKEN`: a token made from the "Edit Cloudflare Workers" template, with **Account > D1 > Edit** added. The account id is in `wrangler.jsonc`.
 
 `LAUNCH_DATE` in `wrangler.jsonc` is the date of puzzle #1.
